@@ -28,7 +28,7 @@ MAJOR SOURCE CORRECTIONS
    plus a nonnegative series rheostat.500rpm result is explicitly conditional on independent
    field excitation or an altered field circuit.
 4. Generator reference Ia6A and If1.01A is not external no-load: external output current4.99A.
-5. Generator rotational-loss arithmetic corrected to1200−100.6×6=603.6W; efficiencies updated.
+5. Slide 38 gives the rotational loss as 1200−100.6×6=596.4 W. Slides 39–40 substitute the reference converted power in its place. The loaded efficiencies use 596.4 W.
 6. Motor half-current source typo0.4ohm corrected to0.1ohm; angular-speed units clarified.
 7.120A full-load armature current is an explicit exercise convention, not inferred from a
    12kW motor-output rating and100V alone.

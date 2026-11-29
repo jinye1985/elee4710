@@ -8,6 +8,6 @@ The p13 curved-pole diagram is treated as an ideal radial air gap. Interpreting 
 
 The separate uniform-field loop laboratory uses a fully specified area-normal convention. e_generated=NBA*omega*sin(theta), torque=-NBA*i*sin(theta), and torque*omega+e_generated*i=0. It is not confused with the radial-gap exercise. There is no commutator in this laboratory.
 
-Added cases (marked Derived Teaching Example) evaluate checked laws with explicit selected parameters: moving bar, two linear-machine operating points, finite-inductance start, and ideal overlap actuator. Finite L and viscous drag are clearly identified as extensions of the original starting model. Curves are RK4 calculations, not measured traces.
+The teaching examples follow the sliding-bar lecture demonstration on pages 8–10 and the rotating-loop exercise on page 13. Finite L and viscous drag are clearly identified as extensions of the original starting model. Curves are RK4 calculations, not measured traces.
 
 Primary cross-checks opened 2026-11-15: OpenStax University Physics 2 §§11.4,11.5,13.3,13.6; MIT 6.061 Chapter 8, energy/coenergy and force, especially pp2–5. All illustrations are original SVG constructions. No source artwork or material data is copied. Corrections/interpretations are listed in references.json/HTML.

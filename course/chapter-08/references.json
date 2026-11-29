@@ -6,7 +6,7 @@
       "author": "Jin Ye, University of Georgia",
       "url": "",
       "checked": "2026-11-15",
-      "license": "User-provided course material. No public redistribution license asserted; original slide images are not embedded."
+      "license": "User-provided course material. The teaching page reproduces the starting-torque figure with a link to slide 6."
     },
     {
       "id": "C08-S2",
@@ -157,7 +157,7 @@
       "formula": "Ephase=4.44 f N Phi kw; Eline=sqrt(3)Ephase for Y; e_k=sqrt(2)Ephase sin(2pi f t+alpha_k).",
       "parameters": "N=120, kw=.95, f=20–80 Hz, Phi=5–30 mWb.",
       "assumptions": "Sinusoidal prescribed flux. No field-current-to-flux or saturation model. Fixed voltage axis allows honest amplitude comparison.",
-      "checks": "Example gives Ephase=506.16 V, Eline=876.69483676 V; three instantaneous phase voltages sum to zero analytically.",
+      "checks": "At 50 Hz and 20 mWb, the model gives 506.16 V per phase and 876.69483676 V line to line. The three instantaneous phase voltages sum to zero.",
       "sources": [
         "C08-S1"
       ]
@@ -202,37 +202,21 @@
   ],
   "examples": [
     {
-      "id": "C08-E1",
-      "title": "Derived teaching example: generated voltage",
-      "given": "Six poles; 50 Hz; N=120; kw=.95; Phi=.020 Wb; Y; open circuit.",
-      "result": "n=1000 rpm; Ef=506.16 V/phase; Eline=876.69483676 V.",
-      "source": "C08-S1 p. 4 equations; selected teaching input values.",
-      "verification": "Computed independently from the speed and EMF relations. No numerical exercise was present in the original nine-page lecture."
-    },
-    {
-      "id": "C08-E2",
-      "title": "Derived teaching example: lagging-load phasor",
-      "given": "V=230 V/phase; I=30 A at 0.8 lagging; Ra=.20 ohm; Xs=2 ohm.",
-      "result": "Ef=270.8+j44.4 V=274.41574299 angle 9.31129127 degrees; Pout=16.56 kW; Qout=12.42 kvar; Pcu=540 W; Pconv=17.10 kW.",
-      "source": "C08-S1 p. 8; C08-S3 equations 24, 32–35; selected teaching input values.",
-      "verification": "Complex multiplication and 3VI* independently checked; I²R conversion/input distinction retained."
-    },
-    {
-      "id": "C08-E3",
-      "title": "Derived teaching example: unity power factor",
-      "given": "Pout=20 kW; Qout=0; V=230 V/phase; Xs=2 ohm; Ra=0.",
-      "result": "Ef=237.19325142 V, delta=14.14662346 degrees, I=28.98550725 A.",
-      "source": "C08-S2 pp. 6–10; C08-S3 equation 35; selected teaching input values.",
-      "verification": "Reverse substitution into the independently implemented P/Q functions returns 20000 W and zero var within 1e−7."
+      "id": "C08-start",
+      "title": "Original starting-torque illustration",
+      "given": "The lecture depicts the two-pole stator field at two positions with the energized rotor held at standstill.",
+      "result": "The torque on the stationary rotor reverses as the field passes, with zero average synchronous torque over a full cycle in the ideal model.",
+      "source": "C08-S1, slides 6–7.",
+      "verification": "Follow the marked torque arrows on slide 6 and relate the result to the starting methods on slide 7."
     }
   ],
   "errata": [
-    "The supplied synchronous lecture contains no worked numeric examples. All three added examples are explicitly labeled derived teaching examples with selected values.",
+    "The lecture illustrates starting torque on slide 6. The teaching page follows this original diagram.",
     "MIT Chapter 9 begins with peak-amplitude phasors and a motor current reference. The lesson uses RMS phase magnitudes and outgoing generator current, hence factors of 3 rather than 3/2 and reversed power signs.",
     "MIT Chapter 9 p. 10 per-unit reactive-power line appears to contain sin(delta); its earlier derived reactive-power equation uses cos(delta). The cosine form is independently obtained from 3VI* and used here.",
     "NPTEL Section 3 equation 24 is displayed with an omitted I in one preceding typeset line; the explicit V=Et−IZs equation and diagram establish the intended KVL. The full complex product is used here.",
     "The qualitative open-circuit characteristic has no claimed numeric calibration. Starting ramps/capture are conceptual, not fabricated measured trajectories.",
     "The primary starting notes describe a torque reversal each half cycle. This chapter states the unambiguous sinusoidal torque and zero cycle average without treating the reversal count as a doubled sinusoidal frequency.",
-    "All circuits, rotor sketches, inverter symbol and plotted data are original explanatory renderings driven by cited relationships. No copied figure, unverified machine performance data or purported experimental video is included."
+    "The interactive circuits, rotor sketches, inverter symbol and plots are original explanatory renderings. The lecture walkthrough credits its figure to slide 6."
   ]
 }

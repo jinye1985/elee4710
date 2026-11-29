@@ -1,33 +1,60 @@
 {
   "course": "IPEM Lab | ELEE 4710",
-  "verified_on": "2026-11-15",
+  "verified_on": "2026-11-29",
   "transport": "Direct file:// browser opening",
   "chapters": 8,
-  "sections": 65,
+  "sections": 73,
   "interactive_labs": 53,
-  "worked_example_panels": 43,
+  "worked_example_panels": 45,
+  "solution_steps": 175,
+  "assignments": 4,
+  "lab_sessions": 3,
+  "assigned_lab_tasks": 7,
   "viewports": [
     390,
-    1100,
-    1440,
-    1920
+    1366
   ],
   "passed": true,
   "checks": [
-    "All eight chapters linked from the course index; previous/next/home navigation resolves.",
-    "Every internal relative link and HTML anchor resolves; no duplicate HTML IDs.",
-    "All chapter initial states have finite readouts; controls, presets and automatic motion were exercised.",
-    "No page overflow at the four checked viewport widths.",
-    "MathJax renders offline without error; zero HTTP requests while opening lesson content.",
-    "English-only visible lesson text; IPEM Lab is present in every chapter header/footer.",
-    "Knowledge labels persist after dynamic updates; calculation and demonstration regions are separated.",
-    "Primary source checks, original exercise recomputation, model assumptions and source corrections recorded in each reference companion.",
-    "Independent mathematical verification includes conservation laws, complex arithmetic, limiting cases, coenergy finite differences and closed-form comparisons of numerical trajectories.",
-    "PNG export checked visually at scrolled chapter locations, with annotation alignment and readable equations."
+    "Compared every base course file with the main-branch Git blob and checked the deployed Chapter 3 HTML.",
+    "Verified the 45 retained examples and figure walkthroughs against the original slide decks. Checked their PDF page links and all 175 teaching steps in both views.",
+    "Matched all four assignment PDF files and the lab manual byte for byte with the instructor files.",
+    "Opened all eight chapter and example pages at desktop and phone widths, expanded the solutions, checked worksheet and assignment navigation, and checked expanded illustrations.",
+    "Verified all relative HTML links, fragments, PDF page destinations and local resource references.",
+    "Tested each student worksheet and the independent instructor regrader directly from disk in Chrome. Verified zero and full credit, recomputation from raw responses, manual marks and JSON import/export.",
+    "Compared the upload overlay with the complete local preview, including the course and chapter checksum files."
   ],
-  "limitations": [
-    "Interactive results use the stated idealizations and selected parameters. They are not measured material or machine data.",
-    "External reference/video destinations require internet access when visited.",
-    "Browser-local annotation persistence can vary by browser profile and local-file storage behavior."
-  ]
+  "previous_validation": {
+    "course": "IPEM Lab | ELEE 4710",
+    "verified_on": "2026-11-15",
+    "transport": "Direct file:// browser opening",
+    "chapters": 8,
+    "sections": 65,
+    "interactive_labs": 53,
+    "worked_example_panels": 43,
+    "viewports": [
+      390,
+      1100,
+      1440,
+      1920
+    ],
+    "passed": true,
+    "checks": [
+      "All eight chapters linked from the course index; previous/next/home navigation resolves.",
+      "Every internal relative link and HTML anchor resolves; no duplicate HTML IDs.",
+      "All chapter initial states have finite readouts; controls, presets and automatic motion were exercised.",
+      "No page overflow at the four checked viewport widths.",
+      "MathJax renders offline without error; zero HTTP requests while opening lesson content.",
+      "English-only visible lesson text; IPEM Lab is present in every chapter header/footer.",
+      "Knowledge labels persist after dynamic updates; calculation and demonstration regions are separated.",
+      "Primary source checks, original exercise recomputation, model assumptions and source corrections recorded in each reference companion.",
+      "Independent mathematical verification includes conservation laws, complex arithmetic, limiting cases, coenergy finite differences and closed-form comparisons of numerical trajectories.",
+      "PNG export checked visually at scrolled chapter locations, with annotation alignment and readable equations."
+    ],
+    "limitations": [
+      "Interactive results use the stated idealizations and selected parameters. They are not measured material or machine data.",
+      "External reference/video destinations require internet access when visited.",
+      "Browser-local annotation persistence can vary by browser profile and local-file storage behavior."
+    ]
+  }
 }

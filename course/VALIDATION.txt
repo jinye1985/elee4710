@@ -1,3 +1,18 @@
+ELEE 4710 teaching revision | 2026-11-29
+
+8 chapters, 73 sections, 53 interactive models, 45 original lecture examples and figure walkthroughs, 175 steps.
+4 original assignments; 3 lab sessions with 7 original tasks.
+
+PASS - Compared every base course file with the main-branch Git blob and checked the deployed Chapter 3 HTML.
+PASS - Verified the 45 retained examples and figure walkthroughs against the original slide decks. Checked their PDF page links and all 175 teaching steps in both views.
+PASS - Matched all four assignment PDF files and the lab manual byte for byte with the instructor files.
+PASS - Opened all eight chapter and example pages at desktop and phone widths, expanded the solutions, checked worksheet and assignment navigation, and checked expanded illustrations.
+PASS - Verified all relative HTML links, fragments, PDF page destinations and local resource references.
+PASS - Tested each student worksheet and the independent instructor regrader directly from disk in Chrome. Verified zero and full credit, recomputation from raw responses, manual marks and JSON import/export.
+PASS - Compared the upload overlay with the complete local preview, including the course and chapter checksum files.
+
+Earlier baseline record
+
 IPEM Lab | ELEE 4710 — Validation record
 Verified: 2026-11-15
 

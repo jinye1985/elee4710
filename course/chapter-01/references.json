@@ -7,7 +7,7 @@
   "course_source": "course-lecture.pdf",
   "reader_note": "The chapter works offline. Reference links open external sources only when selected; no external widgets or live data are loaded by this reference file. Source-location details are collected here rather than displayed as small captions in the chapter.",
   "source_count": 23,
-  "claim_count": 35,
+  "claim_count": 34,
   "sources": [
     {
       "id": "LOCAL-INTRO",
@@ -787,16 +787,6 @@
       ],
       "verification_and_scope": "Answer feedback directly reuses the verified converter, line-loss and machine models; the transformer option is excluded because changing flux is required.",
       "classification": "Sourced concept or stated derivation"
-    },
-    {
-      "id": "REV02",
-      "section": "Review: 600 kWh worked example",
-      "knowledge": "Scaling the course budget by two gives 374+12+16+198=600 kWh, with 33% delivered.",
-      "sources": [
-        "LOCAL-INTRO"
-      ],
-      "verification_and_scope": "Arithmetic derived from slide 21 under the same fixed-fraction assumption as the energy slider.",
-      "classification": "Sourced concept or stated derivation"
     }
   ],
   "models": [
@@ -908,7 +898,6 @@
       ],
       "checks": [
         "187+6+8+99=300 kWh.",
-        "At 600 kWh: 374+12+16+198=600 kWh.",
         "Delivered fraction: 99/300=0.33."
       ],
       "sources": [

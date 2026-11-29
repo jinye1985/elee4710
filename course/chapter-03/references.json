@@ -277,14 +277,6 @@
       "result": "I6∠30A;P623.5382907W,Q−360var",
       "source": "L03 pp34–36",
       "verification": "S720∠−30VA"
-    },
-    {
-      "id": "E03-9",
-      "title": "Y/Delta comparison",
-      "given": "400V line;20∠30Ω per branch",
-      "result": "Y P6928.20323W;DeltaP20784.60969W",
-      "source": "Derived from L03 pp38–45;MIT3",
-      "verification": "Two independent formulas3VphIphcosφ and√3VLILcosφ"
     }
   ],
   "errata": [

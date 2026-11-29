@@ -8,7 +8,7 @@ These addresses work after the `course/` folder is deployed from the repository'
 
 ## Open locally
 
-Double-click `index.html` in this folder. Keep the eight chapter folders beside it. No installation, web server, or start script is required.
+Double-click `index.html` in this folder. Keep the eight chapter folders and the teaching folder beside it. No installation, web server, or start script is required.
 
 To obtain an offline copy from GitHub, [download the main branch ZIP](https://github.com/jinye1985/elee4710/archive/refs/heads/main.zip), extract it, and open `course/index.html`.
 
@@ -29,7 +29,9 @@ The homepage links to every chapter and the reference library. Each chapter link
 
 - **Knowledge Point** identifies definitions, principles, and explanations.
 - **Interactive Demonstration** identifies animations and adjustable teaching models.
-- **Example** headings expand to show worked calculations.
+- **Lecture examples** open one solution step at a time. Each example or figure walkthrough links to the corresponding original lecture slide.
+- **[Assignment](teaching/assignments.html)** contains the four original question sheets, their diagrams and the alternate longer instructor versions where available.
+- **[Lab sessions](teaching/labs.html)** follows the original manual. Students export a worksheet and submit it with the requested model and evidence.
 - **References** companions map knowledge points and calculations to lecture material and external sources, including assumptions and source corrections.
 
 Core course content works offline. External reading and video links require an internet connection. See `README.txt` for annotation controls and other usage details.

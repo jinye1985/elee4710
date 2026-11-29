@@ -4,55 +4,77 @@
     "title": "Introduction to Power Engineering",
     "sections": 9,
     "labs": 5,
-    "examples": 1
+    "examples": 8,
+    "solution_steps": 25,
+    "lab_sessions": []
   },
   {
     "number": 2,
     "title": "Magnetic Circuit Analysis",
-    "sections": 9,
+    "sections": 11,
     "labs": 8,
-    "examples": 7
+    "examples": 8,
+    "solution_steps": 34,
+    "lab_sessions": []
   },
   {
     "number": 3,
     "title": "Review of AC Circuit Analysis",
-    "sections": 8,
+    "sections": 9,
     "labs": 8,
-    "examples": 9
+    "examples": 10,
+    "solution_steps": 37,
+    "lab_sessions": [
+      1
+    ]
   },
   {
     "number": 4,
     "title": "Operational Characteristics of Transformers",
-    "sections": 10,
+    "sections": 11,
     "labs": 9,
-    "examples": 6
+    "examples": 6,
+    "solution_steps": 24,
+    "lab_sessions": [
+      2
+    ]
   },
   {
     "number": 5,
     "title": "Principles of Electromechanical Energy Conversion",
-    "sections": 7,
+    "sections": 8,
     "labs": 6,
-    "examples": 5
+    "examples": 2,
+    "solution_steps": 9,
+    "lab_sessions": []
   },
   {
     "number": 6,
     "title": "DC Machines",
-    "sections": 8,
+    "sections": 9,
     "labs": 7,
-    "examples": 8
+    "examples": 8,
+    "solution_steps": 34,
+    "lab_sessions": [
+      3
+    ]
   },
   {
     "number": 7,
     "title": "Induction Machines",
-    "sections": 7,
+    "sections": 8,
     "labs": 5,
-    "examples": 3
+    "examples": 2,
+    "solution_steps": 9,
+    "lab_sessions": []
   },
   {
     "number": 8,
     "title": "Synchronous Machines",
-    "sections": 7,
+    "sections": 8,
     "labs": 5,
-    "examples": 4
+    "examples": 1,
+    "solution_steps": 3,
+    "lab_sessions": []
   }
 ]

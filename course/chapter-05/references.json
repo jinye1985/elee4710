@@ -213,28 +213,12 @@
   ],
   "examples": [
     {
-      "id": "E05-1",
-      "title": "Moving conductor",
-      "given": "B = 0.8 T, length 0.5 m, speed 8 m/s, current 3 A.",
-      "result": "EMF 3.2 V; force 1.2 N; converted power 9.6 W.",
-      "source": "Derived from L05, pages 4–5.",
-      "verification": "EMF × current equals force × velocity."
-    },
-    {
-      "id": "E05-2",
-      "title": "Motor and generator operation",
-      "given": "Supply 12 V, R = 2 ohm, k = 0.4; speeds 20 and 45 m/s.",
-      "result": "At 20 m/s: current 2 A, converted power 16 W. At 45 m/s: current −3 A, converted power −54 W.",
-      "source": "Derived from L05, pages 8–10.",
-      "verification": "Electrical input − copper loss − mechanical conversion = 0."
-    },
-    {
-      "id": "E05-3",
-      "title": "Steady operating point after a linear start",
-      "given": "V = 12 V, R = 2 ohm, k = 0.4, b = 0.02 N s/m, L = 0.1 H.",
-      "result": "Speed 24 m/s; current 1.2 A; input 14.4 W = copper loss 2.88 W + drag loss 11.52 W.",
-      "source": "Derived from L05 page 6 and the MIT8 energy balance.",
-      "verification": "KVL and force balance agree. Initial current remains zero with finite inductance."
+      "id": "L05-bar",
+      "title": "Original sliding-bar demonstration",
+      "given": "The lecture shows a sliding bar in a magnetic field at startup, while driving a load, and when an external pull drives the bar.",
+      "result": "At startup the bar has zero motional EMF. During acceleration the induced EMF rises. An external pull can drive the induced voltage above the supply and reverse the current.",
+      "source": "L05, pages 8–10.",
+      "verification": "Follow the current and force directions in the three original lecture figures, using the same polarity convention throughout."
     },
     {
       "id": "E05-4",
@@ -243,14 +227,6 @@
       "result": "Mechanical frequency 0.999493043 Hz; speed 59.96958256 rpm; two 1 N forces; 1 N m torque magnitude; 6.28 V total EMF magnitude.",
       "source": "L05, page 13.",
       "verification": "Conditional on radius 0.5 m and the radial-gap model. Torque and EMF are calculated independently from conductor laws. Reversing current does not change prescribed-motion EMF."
-    },
-    {
-      "id": "E05-5",
-      "title": "Coenergy actuator",
-      "given": "N = 200, depth 0.02 m, overlap 0.04 m, each gap 0.002 m, current 2 A.",
-      "result": "L = 10.05309649 mH; stored energy 20.10619298 mJ; force 0.5026548246 N.",
-      "source": "Derived from MIT8 and the linear magnetic reluctance relation.",
-      "verification": "Finite difference of coenergy with overlap at fixed current agrees with the analytic force."
     }
   ],
   "errata": [

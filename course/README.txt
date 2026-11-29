@@ -14,7 +14,7 @@ Use Contents to move within a chapter. Pause motion stops automatic animations; 
 Pen, Mark, Erase and Undo/Redo are available in the annotation toolbar. Save exports the current viewport and annotations as PNG. Esc returns to reading. Use × to hide the toolbar; Shift+A brings it back. Local browser storage keeps annotations without modifying the HTML file; behavior can vary across local-file browser profiles.
 
 EVIDENCE
-Each reference companion maps knowledge and computations to supplied lectures and inspected external sources. Original source mistakes or ambiguous assumptions are identified there. Added numerical cases and curves are explicitly marked as derived teaching models, not measured data. Chapter 5 follows the syllabus topic and the opening electromechanical material in the supplied DC-machine lecture.
+Each reference companion maps knowledge and computations to supplied lectures and inspected external sources. Original source mistakes or ambiguous assumptions are identified there. Example cards cite the original lecture slides. Interactive simulations identify their modeling assumptions. Chapter 5 follows the syllabus topic and the opening electromechanical material in the supplied DC-machine lecture.
 Supplied course PDFs are included for personal study. They retain their original copyright; no public redistribution license is asserted. Third-party software licenses accompany each chapter.
 
 CHAPTERS

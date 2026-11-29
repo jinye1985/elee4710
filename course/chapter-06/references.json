@@ -368,12 +368,12 @@
     {
       "id": "C06-M05",
       "title": "Shunt power balance",
-      "formula": "Motor: E=100−.1I,Pin=100(I+.99),Pout=EI−596.4. Generator: E=100+.1I,Pin=EI+603.6,Pout=100(I−1.01). Pcu=.1I²; Pfield=100If; eta=Pout/Pin.",
+      "formula": "Motor: E=100−.1I,Pin=100(I+.99),Pout=EI−596.4. Generator: E=100+.1I,Pin=EI+596.4,Pout=100(I−1.01). Pcu=.1I²; Pfield=100If; eta=Pout/Pin.",
       "parameters": "I=6–120 A; k derived from99.4 V or100.6 V at1000 rpm.",
       "assumptions": "Fixed field and constant rotational losses; no brush or stray-load losses; field included in total machine boundary.",
       "checks": [
         "Motor120A eta82.350607%; motor60A eta82.695524%.",
-        "Generator120A eta84.728987%; generator60A eta84.711931%.",
+        "Generator120A eta84.772449%; generator60A eta84.799609%.",
         "Input−output−copper−field−rotational=0."
       ],
       "sources": [
@@ -454,9 +454,9 @@
       "id": "C06-E05",
       "title": "Shunt generator losses and loading",
       "given": "V100,Ra.1,Rfw80,n01000,Ia06,mechanical input1200W,graphIf1.01;Ia120/60.",
-      "result": "E0=100.6,k=.96065924,Rfc19.0099,Prot603.6.120A:n1113.3201,T115.2791,Pout11899,Pin14043.6,eta84.72899%.60A:n1053.6779,T57.63955,Pout5899,Pin6963.6,eta84.71193%.",
+      "result": "E0=100.6,k=.96065924,Rfc19.0099,Prot596.4.120A:n1113.3201,T115.2791,Pout11899,Pin14036.4,eta84.77245%.60A:n1053.6779,T57.63955,Pout5899,Pin6956.4,eta84.79961%.",
       "source": "C06-S01 pp37–40",
-      "verification": "Corrected1200−100.6×6=603.6W. Reference condition not called no-load becauseIL=6−1.01=4.99A. Complete power balance checked."
+      "verification": "Rotational loss is 1200−100.6×6=596.4 W. Reference condition not called no-load becauseIL=6−1.01=4.99A. Complete power balance checked."
     },
     {
       "id": "C06-E06",
@@ -520,9 +520,9 @@
       "resolution": "Treat as reference operating point: external current4.99A, not no-load."
     },
     {
-      "source": "C06-S01 p38",
-      "issue": "1200−100.6×6 incorrectly printed596.4W.",
-      "resolution": "Correct rotational loss603.6W and propagate to loaded efficiency."
+      "source": "C06-S01 pp38–40",
+      "issue": "Slide 38 gives the correct rotational loss of 596.4 W. Slides 39–40 substitute 603.6 W in the mechanical input.",
+      "resolution": "Use 596.4 W for rotational loss at both loads. The 603.6 W value is the converted electrical power at the reference point."
     },
     {
       "source": "C06-S01 pp45–51",

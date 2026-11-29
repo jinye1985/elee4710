@@ -14,7 +14,7 @@ Coverage by original page:
 9: closing identification -> common IPEM Lab footer.
 
 Extension scope:
-The original has no numerical exercises. Three added exercises use selected teaching values and are labeled accordingly. Power-angle, real/reactive power and operating-limit sections are verified extensions of the original equivalent circuit, not falsely attributed original lecture examples.
+The original lecture uses diagrams and equations. Its starting-torque illustration on page 6 supplies the guided example. Power-angle, real/reactive power and operating-limit sections extend the original equivalent circuit.
 
 External checks:
 MIT OCW Kirtley Chapter 9, primary PDF: classical round-rotor circuit, phasors, motor/generator direction, RMS versus initial peak values, P/Q expressions, excitation, starting and saliency limits.
@@ -23,7 +23,7 @@ NPTEL Lecture 17 primary page: reactive-power supply/absorption by field excitat
 Notation and apparent source typographical errors are recorded in references.json; none were copied blindly.
 
 Validation:
-node --check chapter.js passed. Combined model verification with Chapter 07: 4149 assertions, including 385 excitation/angle combinations, complex apparent-power identity, P odd/Q even symmetry, zero-current boundary, maximum ideal power at 90 degrees and reverse substitution of unity-power-factor example.
+node --check chapter.js passed. Combined model verification with Chapter 07: 4149 assertions, including 385 excitation/angle combinations, complex apparent-power identity, P odd/Q even symmetry, zero-current boundary, maximum ideal power at 90 degrees and a unity-power-factor operating-point check.
 No imported media, no external JavaScript dependency and no server requirement. OCC is explicitly qualitative. Starting ramp/capture times are labeled animation-only, not simulation predictions.
 
 Browser QA update: direct file previews verified at 1440 and 390 px with no JavaScript errors, MathJax errors, HTTP requests, overflow, duplicate IDs, initial NaN/Infinity or empty readouts. All range boundaries, select options and preset buttons exercised. Global animation pause/resume verified. Small-display canvas text enlarged and redrawn on resize. Final course-wrapper checks also cover 1100 and 1920 px; the consolidated final-bundle-qa.json records the final bundle state.

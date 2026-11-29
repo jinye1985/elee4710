@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Teaching examples · Chapter 7 | ELEE 4710 · IPEM Lab</title><link rel="stylesheet" href="../teaching/teaching.css"></head><body ><a href="#main" class="skip">Skip to content</a><header class="top"><div class="bar"><b class="brand">IPEM Lab <small>ELEE 4710</small></b><nav aria-label="Course navigation"><a href="index.html">Back to chapter</a><a href="../teaching/assignments.html">Assignment</a><a href="../teaching/labs.html">Lab sessions</a></nav></div></header><main id="main"><div class="intro"><span class="eyebrow">Chapter 07 · Induction Machines</span><h1>Lecture examples</h1><p>Start with the question and its figure. Ask for a prediction, then reveal one solution step at a time.</p></div><details open><summary>Choose an example</summary><ol class="cover-list"><li><a href="#ex-1">Example 1 · Field speeds in a 100 hp induction motor</a></li><li><a href="#ex-2">Example 2 · Where the input power goes in a 15 hp motor</a></li></ol></details><article class="worked-example" id="ex-1">
+  <h2>Example 1 · Field speeds in a 100 hp induction motor</h2>
+  <p><strong>Original lecture problem.</strong> A three-phase, 460 V, 100 hp, 60 Hz, four-pole induction machine delivers rated output at a slip of 0.05. Its stator-to-rotor turns ratio is 1:0.5.</p>
+  <p>Find (a) synchronous and motor speeds, (b) rotating air-gap field speed, (c) rotor frequency, (d) slip speed, (e) rotor-field speed relative to the rotor, stator and stator rotating field, and (f) induced rotor voltage at operating speed. Take the direction of the stator rotating field as positive.</p>
+  <p class="source"><a href="course-lecture.pdf#page=7">Original problem, slide 7</a> · <a href="course-lecture.pdf#page=8">Original solution, slide 8</a></p>
+  <details><summary>Step 1 · (a) Find the field and shaft speeds</summary>
+    <p>Four poles form two pole pairs. The field makes one mechanical turn every two electrical cycles. Thus <i>n</i><sub>s</sub> = 120<i>f</i>/<i>p</i> = 120 × 60 / 4 = <strong>1,800 rpm</strong>. The shaft falls behind by a fraction <i>s</i> of that speed. Its speed is <i>n</i> = (1 − <i>s</i>)<i>n</i><sub>s</sub> = 0.95 × 1,800 = <strong>1,710 rpm</strong>.</p>
+  </details>
+  <details><summary>Step 2 · (b) Identify the air-gap field speed</summary>
+    <p>Use the stationary stator as the reference. The fundamental three-phase field makes 30 mechanical turns per second, so the air-gap field rotates at <strong>1,800 rpm</strong> in the positive direction.</p>
+  </details>
+  <details><summary>Step 3 · (c, d) Find rotor frequency and slip speed</summary>
+    <p>The rotor sees only the relative motion between its conductors and the field. Its electrical frequency is <i>f</i><sub>2</sub> = <i>s f</i><sub>1</sub> = 0.05 × 60 = <strong>3 Hz</strong>. The mechanical speed difference is <i>n</i><sub>s</sub> − <i>n</i> = 1,800 − 1,710 = <strong>90 rpm</strong>. With four poles, 90 rpm indeed gives (90 / 60) × 2 = 3 electrical cycles per second.</p>
+  </details>
+  <details><summary>Step 4 · (e) Change the observer’s reference frame</summary>
+    <ol>
+      <li><strong>Relative to the rotor structure.</strong> The rotor current produces a four-pole field at 3 Hz. Its speed is 120 × 3 / 4 = <strong>+90 rpm</strong>.</li>
+      <li><strong>Relative to the stator structure.</strong> Add the shaft speed to the field’s motion on the rotor. The answer is 1,710 + 90 = <strong>+1,800 rpm</strong>.</li>
+      <li><strong>Relative to the stator rotating field.</strong> Subtract the observer’s 1,800 rpm. The rotor field moves at 1,800 − 1,800 = <strong>0 rpm</strong> relative to that field.</li>
+    </ol>
+  </details>
+  <details><summary>Step 5 · (f) Obtain the operating rotor voltage per phase</summary>
+    <p>Use the assumptions implicit in the slide solution. Treat 460 V as line-to-line voltage on a wye-connected stator, approximate the stator induced phase voltage by its terminal phase voltage and use the stated effective turns ratio.</p>
+    <ol>
+      <li>Stator phase voltage is <i>E</i><sub>1</sub> ≈ 460 / √3 = 265.58 V.</li>
+      <li>At standstill the rotor sees the full field speed. Its induced phase voltage is <i>E</i><sub>2,0</sub> = (0.5 / 1) × 265.58 = 132.79 V.</li>
+      <li>At slip 0.05 the induced rotor phase voltage scales with slip. <i>E</i><sub>2</sub> = 0.05 × 132.79 = <strong>6.64 V RMS per phase</strong>.</li>
+    </ol>
+    <p><strong>Check.</strong> At synchronous speed, slip and induced rotor voltage both fall to zero. The 100 hp rating identifies the operating point; none of these kinematic quantities requires a power conversion.</p>
+  </details>
+</article>
+<article class="worked-example" id="ex-2">
+  <h2>Example 2 · Where the input power goes in a 15 hp motor</h2>
+  <p><strong>Original lecture problem.</strong> A three-phase, 15 hp, 460 V, four-pole, 60 Hz induction motor delivers full shaft output at 1,728 rpm. Combined windage and friction loss is 750 W. Determine (a) mechanical power developed, (b) air-gap power, (c) rotor copper loss and (d) mechanical torque. Use the lecture conversion of 746 W per hp.</p>
+  <p class="source"><a href="course-lecture.pdf#page=14">Original problem, slide 14</a> · <a href="course-lecture.pdf#page=15">Lecture solution through part (c), slide 15</a></p>
+  <figure><img src="ex-power-flow.png" width="848" height="362" style="max-width:100%;height:auto" alt="Motor power-flow diagram with air-gap power, rotor copper loss, developed mechanical power, friction and windage, and output shaft power."><figcaption>Follow the shaft output backward through the loss branches. <a href="course-lecture.pdf#page=11">Lecture power-flow diagram, slide 11</a>.</figcaption></figure>
+  <details><summary>Step 1 · (a) Work backward from shaft output</summary>
+    <p>Full-load shaft output is <i>P</i><sub>shaft</sub> = 15 × 746 = 11,190 W. Developed mechanical power supplies both the external shaft load and the internal rotational losses. Add back the 750 W lost to friction and windage. <i>P</i><sub>dev</sub> = 11,190 + 750 = <strong>11,940 W</strong>.</p>
+  </details>
+  <details><summary>Step 2 · Calculate the operating slip</summary>
+    <p>The field speed is <i>n</i><sub>s</sub> = 120 × 60 / 4 = 1,800 rpm. The shaft lags by 1,800 − 1,728 = 72 rpm. Slip is <i>s</i> = 72 / 1,800 = <strong>0.04</strong>.</p>
+  </details>
+  <details><summary>Step 3 · (b, c) Split the air-gap power</summary>
+    <p>In the lecture’s induction-motor model, the rotor copper loss takes the fraction <i>s</i> of the power crossing the air gap, leaving 1 − <i>s</i> for mechanical conversion. The given developed power is therefore 96% of the air-gap input.</p>
+    <p>(b) <i>P</i><sub>ag</sub> = <i>P</i><sub>dev</sub> / (1 − <i>s</i>) = 11,940 / 0.96 = <strong>12,437.5 W</strong>.</p>
+    <p>(c) <i>P</i><sub>rotor Cu</sub> = <i>s P</i><sub>ag</sub> = 0.04 × 12,437.5 = <strong>497.5 W</strong>. Check the split by adding 11,940 + 497.5 = 12,437.5 W.</p>
+  </details>
+  <details><summary>Step 4 · (d) Use the power at the requested torque location</summary>
+    <p>The mechanical angular speed is <i>ω</i><sub>m</sub> = 2π × 1,728 / 60 = 180.956 rad/s. Slide 11 defines mechanical torque using developed mechanical power. Apply <i>P</i> = <i>Tω</i> at that location to complete part (d).</p>
+    <p><i>T</i><sub>developed</sub> = 11,940 / 180.956 = <strong>65.98 N·m</strong>.</p>
+    <p>If measuring at the external load shaft, use delivered power instead. <i>T</i><sub>shaft</sub> = 11,190 / 180.956 = <strong>61.84 N·m</strong>. The 4.14 N·m difference supplies the 750 W of rotational losses.</p>
+  </details>
+</article>
+</main><footer class="foot"><b>IPEM Lab</b><span>Fundamentals of Power Engineering</span></footer></body></html>

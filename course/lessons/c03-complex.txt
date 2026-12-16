@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 03  /  Reading a complex number
+
+Give direction a sign    z = x + j y
+Draw a horizontal real axis and a vertical imaginary axis, then mark a point using two signed coordinates. A negative horizontal component moves left, while a positive vertical component moves upward from the origin.
+
+Find length and angle    Magnitude = √(x² + y²)
+The distance from the origin follows from the right triangle formed by the two components. To find direction, check both signs because an ordinary inverse tangent can put the angle in the wrong quadrant.
+
+Choose a convenient form    Add components • multiply lengths
+For addition, combine the horizontal components together and then combine the vertical components together. For multiplication, multiply the magnitudes and add the angles, then check whether the direction makes sense.
+
+Check your understanding
+Where does the point −3 + j4 lie, and what is its magnitude?
+
+It lies in quadrant two. The magnitude is five, from the two perpendicular components.

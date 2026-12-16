@@ -1,0 +1,45 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.811
+Connect a synchronous machine to a system with
+
+00:00:02.811 --> 00:00:05.411
+fixed frequency and suppose the rotor stays in step.
+
+00:00:05.951 --> 00:00:08.574
+The supply frequency and pole count then fix
+
+00:00:08.574 --> 00:00:11.524
+the average steady speed even
+when shaft loading changes.
+
+00:00:12.604 --> 00:00:15.477
+A small increase in motor load briefly slows the
+
+00:00:15.477 --> 00:00:18.351
+rotor and shifts it farther
+behind the rotating reference.
+
+00:00:18.891 --> 00:00:22.306
+The larger lag produces extra
+electromagnetic torque on the
+
+00:00:22.306 --> 00:00:26.101
+usual stable branch, restoring
+synchronous speed at a new angle.
+
+00:00:27.181 --> 00:00:31.067
+Measure electrical load angle from
+terminal voltage to internal voltage,
+
+00:00:31.067 --> 00:00:33.787
+taking a leading internal voltage as positive.
+
+00:00:34.327 --> 00:00:38.064
+With four poles, one mechanical degree
+of relative displacement corresponds
+
+00:00:38.064 --> 00:00:42.175
+to two electrical degrees because
+the rotor has two pole pairs.
+

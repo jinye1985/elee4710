@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.931
+Suppose a balanced three phase line must deliver a
+
+00:00:02.931 --> 00:00:05.632
+fixed amount of real power at a given power factor.
+
+00:00:06.172 --> 00:00:08.459
+Doubling the receiving voltage cuts the required
+
+00:00:08.459 --> 00:00:10.746
+line current in half under those conditions.
+
+00:00:11.826 --> 00:00:14.197
+Each conductor dissipates heat in proportion to its
+
+00:00:14.197 --> 00:00:16.865
+resistance and the square of the current it carries.
+
+00:00:17.405 --> 00:00:20.131
+Halving that current reduces
+the total conductor loss
+
+00:00:20.131 --> 00:00:23.198
+to one quarter if the resistances stay the same.
+
+00:00:24.278 --> 00:00:26.666
+This is why a transmission system raises the
+
+00:00:26.666 --> 00:00:29.352
+voltage for distance, then lowers it near the load.
+
+00:00:29.892 --> 00:00:33.009
+Higher voltage also brings
+insulation and equipment costs,
+
+00:00:33.009 --> 00:00:36.126
+so the best voltage depends on the application.
+

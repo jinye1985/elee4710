@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.233
+Parallel branches share the same terminal voltage,
+
+00:00:03.233 --> 00:00:06.746
+so calculate each branch current
+using that common reference.
+
+00:00:07.286 --> 00:00:09.706
+Admittance tells us how much current a branch
+
+00:00:09.706 --> 00:00:12.429
+draws per volt and is the reciprocal of impedance.
+
+00:00:13.509 --> 00:00:15.918
+The source current equals the phasor sum of
+
+00:00:15.918 --> 00:00:18.629
+the branch currents, which may
+point in different directions.
+
+00:00:19.169 --> 00:00:22.113
+Factoring out the common voltage leaves a simple
+
+00:00:22.113 --> 00:00:25.056
+sum of admittances, even when
+branch impedances differ.
+
+00:00:26.136 --> 00:00:29.053
+An ideal capacitor draws leading current while an
+
+00:00:29.053 --> 00:00:32.335
+ideal inductor draws lagging
+current at the same voltage.
+
+00:00:32.875 --> 00:00:35.743
+When those currents cancel
+exactly, the source supplies
+
+00:00:35.743 --> 00:00:38.611
+only the current drawn by the parallel resistor.
+

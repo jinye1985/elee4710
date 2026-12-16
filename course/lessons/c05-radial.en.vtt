@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.445
+Shape the pole faces around a cylindrical rotor
+
+00:00:03.445 --> 00:00:06.758
+so that magnetic flux crosses
+the gap approximately radially.
+
+00:00:07.298 --> 00:00:10.019
+An active conductor runs parallel to the shaft,
+
+00:00:10.019 --> 00:00:13.080
+and rotation carries it tangentially
+through the local field.
+
+00:00:14.160 --> 00:00:16.459
+The magnetic force acts along a tangent,
+
+00:00:16.459 --> 00:00:19.744
+so its full magnitude contributes
+to torque about the shaft.
+
+00:00:20.284 --> 00:00:23.083
+A second conductor on the opposite side can produce
+
+00:00:23.083 --> 00:00:26.193
+an opposite force that turns the shaft the same way.
+
+00:00:27.273 --> 00:00:30.675
+With matching pole strengths and
+suitable connections, the two
+
+00:00:30.675 --> 00:00:34.077
+active sides contribute equally
+to torque and induced voltage.
+
+00:00:34.617 --> 00:00:37.190
+This simple result applies under the pole faces,
+
+00:00:37.190 --> 00:00:40.085
+where we can neglect field changes near the edges.
+

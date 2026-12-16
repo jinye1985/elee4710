@@ -1,0 +1,45 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.024
+Choose the secondary voltage as your phase reference
+
+00:00:03.024 --> 00:00:05.864
+and divide its phasor by the complex load impedance.
+
+00:00:06.404 --> 00:00:09.902
+Positive inductive reactance gives
+a lagging current, while negative
+
+00:00:09.902 --> 00:00:13.788
+capacitive reactance gives a
+leading current for a passive load.
+
+00:00:14.868 --> 00:00:17.712
+Use the complex conjugate of the current phasor
+
+00:00:17.712 --> 00:00:20.557
+when multiplying by voltage to obtain complex power.
+
+00:00:21.097 --> 00:00:25.178
+For the same resistance, reversing
+the sign of reactance reverses
+
+00:00:25.178 --> 00:00:29.258
+reactive power while leaving real
+power unchanged at fixed voltage.
+
+00:00:30.338 --> 00:00:33.177
+Referring a load to the primary multiplies its
+
+00:00:33.177 --> 00:00:36.016
+resistance and reactance by
+the same positive factor.
+
+00:00:36.556 --> 00:00:40.242
+Their relative proportions stay unchanged,
+so an ideal transformer preserves
+
+00:00:40.242 --> 00:00:43.928
+both the power factor and its
+leading or lagging character.
+

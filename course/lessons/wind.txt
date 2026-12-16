@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 01  /  From wind speed to grid frequency
+
+Begin with the shaft    Blades → shaft → generator
+A wind turbine captures part of the moving air's energy and transfers mechanical power along a shaft. In this configuration a gearbox increases generator speed while reducing torque, with some power lost in transmission.
+
+Separate the frequencies    Generator AC → DC → grid AC
+As the wind and shaft speed change, the frequency produced by a variable speed generator can also change. The rectifier supplies a direct current link, and a controlled inverter delivers alternating current synchronized with the grid.
+
+Trace the final connection    Inverter → transformer → grid
+A transformer adjusts voltage for the connection while the inverter controls the current delivered into the network. Trace the chain backward and identify which component sets the output frequency and which adjusts the voltage level.
+
+Check your understanding
+Why can a turbine rotate at different speeds on a fixed-frequency grid?
+
+A full power converter decouples generator frequency from grid frequency through its DC link.

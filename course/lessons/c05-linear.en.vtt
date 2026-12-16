@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.336
+Connect a sliding bar to a constant voltage
+
+00:00:03.336 --> 00:00:06.526
+source through a resistor and
+neglect any inductive voltage.
+
+00:00:07.066 --> 00:00:10.160
+As the bar moves forward,
+its induced voltage opposes
+
+00:00:10.160 --> 00:00:13.254
+the source and leaves less
+voltage across the resistor.
+
+00:00:14.334 --> 00:00:17.451
+Below the ideal unloaded
+speed, current flows from the
+
+00:00:17.451 --> 00:00:20.568
+source and the magnetic force
+drives the bar forward.
+
+00:00:21.108 --> 00:00:25.066
+At exactly that speed, induced
+voltage matches the source,
+
+00:00:25.066 --> 00:00:28.144
+so current and electromagnetic force both vanish.
+
+00:00:29.224 --> 00:00:31.554
+Suppose an external drive pushes the bar
+
+00:00:31.554 --> 00:00:34.216
+faster while the source voltage stays the same.
+
+00:00:34.756 --> 00:00:38.182
+Current reverses and the opposing
+force extracts mechanical power,
+
+00:00:38.182 --> 00:00:41.989
+some of which returns to the
+source after resistive losses.
+

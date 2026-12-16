@@ -1,0 +1,42 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.095
+Changing current in one winding can induce a
+
+00:00:03.095 --> 00:00:06.015
+voltage in another winding
+that shares its magnetic flux.
+
+00:00:06.555 --> 00:00:09.378
+The coupling coefficient describes how closely the
+
+00:00:09.378 --> 00:00:12.604
+windings are linked, with unity
+representing ideal coupling.
+
+00:00:13.684 --> 00:00:15.667
+Trace the series current and mark whether
+
+00:00:15.667 --> 00:00:17.933
+it enters the dotted terminal of each winding.
+
+00:00:18.473 --> 00:00:21.194
+When it enters both dots, the magnetic effects
+
+00:00:21.194 --> 00:00:24.255
+reinforce each other and the mutual term adds twice.
+
+00:00:25.335 --> 00:00:28.034
+If current enters one dotted terminal and leaves
+
+00:00:28.034 --> 00:00:30.733
+the other, the winding
+contributions oppose one another.
+
+00:00:31.273 --> 00:00:34.338
+For unequal turns, some net
+excitation remains even when
+
+00:00:34.338 --> 00:00:37.403
+the two windings link exactly the same core flux.
+

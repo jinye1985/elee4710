@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 01  /  Accounting for energy losses
+
+Read a flow diagram    300 kWh of fuel energy
+Start with three hundred kilowatt hours of fuel energy and follow the widths of the outgoing bands. In this illustrative plant, thermal losses take one hundred eighty seven kilowatt hours before electricity leaves the generator.
+
+Account for each exit    300 − 187 − 6 − 8 = 99 kWh
+The plant uses another six kilowatt hours, and the network dissipates eight kilowatt hours along the way. That leaves ninety nine kilowatt hours at the customer, or thirty three percent of the input.
+
+Move the boundary    η = delivered energy / input
+The network alone receives one hundred seven kilowatt hours and delivers ninety nine in this same example. State the two measurement points before quoting an efficiency, because the boundary changes the meaning of the result.
+
+Check your understanding
+Does a 33 percent fuel-to-load efficiency imply a 67 percent line loss?
+
+No. Conversion, station use and network losses all lie inside this boundary.

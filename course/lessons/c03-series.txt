@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 03  /  Why series reactances cancel
+
+Use the shared current    Z = R + j (ωL − 1/(ωC))
+In a series circuit, the same current passes through the resistor, the inductor and the capacitor. Use that current as the reference and add the three voltage drops as complex quantities.
+
+Watch the frequency    Higher frequency → larger XL
+An ideal inductor contributes positive reactance that increases with frequency, while capacitive reactance has the opposite sign. As frequency increases, the magnitude of the capacitive term shrinks and the inductive term eventually dominates.
+
+Find the balance point    ω₀ = 1 / √(L C)
+At resonance, the two reactive drops have equal magnitudes and opposite directions, leaving a purely resistive input. With fixed source voltage and positive resistance, the current reaches its maximum even though each reactive voltage can be large.
+
+Check your understanding
+At series resonance, can the voltage across the inductor exceed the source voltage?
+
+Yes. Large inductor and capacitor voltages can cancel in the phasor sum while the resistor takes the full source voltage.

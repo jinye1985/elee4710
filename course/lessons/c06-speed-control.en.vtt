@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.281
+For a constant field, each additional unit of
+
+00:00:03.281 --> 00:00:06.409
+load torque requires a proportional
+increase in armature current.
+
+00:00:06.949 --> 00:00:10.334
+Reducing armature voltage shifts
+the whole speed curve downward
+
+00:00:10.334 --> 00:00:13.718
+while leaving its slope
+unchanged in the ideal model.
+
+00:00:14.798 --> 00:00:18.235
+Adding series resistance leaves
+the ideal unloaded speed
+
+00:00:18.235 --> 00:00:21.671
+unchanged because the unloaded
+armature current is zero.
+
+00:00:22.211 --> 00:00:24.970
+Under load, the extra voltage drop lowers speed
+
+00:00:24.970 --> 00:00:28.074
+and the resistor turns additional
+electrical power into heat.
+
+00:00:29.154 --> 00:00:31.388
+Once armature voltage reaches its limit,
+
+00:00:31.388 --> 00:00:34.739
+a weaker field can allow operation above base speed.
+
+00:00:35.279 --> 00:00:39.736
+At the same current limit, torque
+capability falls as speed rises,
+
+00:00:39.736 --> 00:00:43.382
+giving approximately constant
+converted power when losses are small.
+

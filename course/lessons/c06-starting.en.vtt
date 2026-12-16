@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.525
+A stationary rotor produces no rotational voltage to
+
+00:00:03.525 --> 00:00:06.549
+oppose the voltage applied
+across the armature circuit.
+
+00:00:07.089 --> 00:00:10.340
+Dividing supply voltage by
+the small armature resistance
+
+00:00:10.340 --> 00:00:13.997
+predicts a potentially large
+current if inductance is neglected.
+
+00:00:15.077 --> 00:00:18.189
+In an initially unenergized
+winding, inductance keeps the
+
+00:00:18.189 --> 00:00:21.300
+current continuous at the instant the switch closes.
+
+00:00:21.840 --> 00:00:25.242
+Current can then rise quickly
+while mechanical inertia keeps
+
+00:00:25.242 --> 00:00:28.643
+speed close to zero during that
+first electrical response.
+
+00:00:29.723 --> 00:00:32.838
+A controlled drive can reduce
+the initial armature voltage,
+
+00:00:32.838 --> 00:00:35.261
+limiting current until the rotor gains speed.
+
+00:00:35.801 --> 00:00:39.087
+As rotation builds opposing
+voltage, the drive can increase
+
+00:00:39.087 --> 00:00:42.372
+applied voltage while maintaining
+the desired current and torque.
+

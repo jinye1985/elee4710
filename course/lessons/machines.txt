@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 01  /  What changes as a coil turns?
+
+Choose the area normal    Φ = B A cos θ
+Place a flat coil in a uniform magnetic field and imagine an arrow perpendicular to its surface. The flux through each turn depends on the angle between that arrow and the magnetic field.
+
+Watch the rate of change    e = −N dΦ / dt
+Rotate the coil steadily about an in-plane axis perpendicular to the field and track the flux. When flux reaches a smooth maximum, its instantaneous rate of change is zero, and so is the induced voltage.
+
+Reverse the energy transfer    Generator ↔ motor
+A generator converts mechanical input into electrical output when the rotating winding supplies current to a load. A motor takes electrical input and uses forces on current carrying conductors to produce torque on a shaft.
+
+Check your understanding
+At what orientation is flux greatest for a planar loop?
+
+The maximum positive flux occurs when the chosen area normal points along the magnetic field.

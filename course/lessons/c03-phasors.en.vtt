@@ -1,0 +1,45 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.457
+Imagine driving a resistor
+with a sinusoidal current,
+
+00:00:03.457 --> 00:00:07.524
+then finding a constant current that
+produces the same average heating.
+
+00:00:08.064 --> 00:00:10.925
+That constant value is the root mean square current,
+
+00:00:10.925 --> 00:00:14.740
+equal to the sinusoidal peak
+divided by the square root of two.
+
+00:00:15.820 --> 00:00:18.295
+Use a cosine reference
+throughout the circuit so that
+
+00:00:18.295 --> 00:00:21.044
+every phase angle describes
+a shift from the same clock.
+
+00:00:21.584 --> 00:00:24.022
+A sine wave reaches its peak one quarter cycle
+
+00:00:24.022 --> 00:00:26.460
+later than a cosine wave with the same argument.
+
+00:00:27.540 --> 00:00:30.676
+Phasors remove the shared rotation of sinusoids at
+
+00:00:30.676 --> 00:00:34.205
+one frequency and retain their
+relative angles and magnitudes.
+
+00:00:34.745 --> 00:00:37.591
+For a linear circuit with harmonics, solve each
+
+00:00:37.591 --> 00:00:40.793
+frequency separately and combine
+the resulting waveforms in time.
+

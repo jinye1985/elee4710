@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.364
+As sinusoidal rotor flux sweeps past the stator,
+
+00:00:03.364 --> 00:00:07.303
+each phase winding develops a voltage
+from its changing flux linkage.
+
+00:00:07.843 --> 00:00:10.891
+The winding axes place the
+three voltage waveforms one
+
+00:00:10.891 --> 00:00:13.939
+hundred twenty electrical degrees
+apart in a balanced machine.
+
+00:00:15.019 --> 00:00:18.531
+For a fixed winding, the induced
+voltage magnitude scales
+
+00:00:18.531 --> 00:00:22.043
+with electrical frequency and
+peak magnetic flux per pole.
+
+00:00:22.583 --> 00:00:26.034
+Hold speed constant and double
+the actual flux per pole,
+
+00:00:26.034 --> 00:00:28.794
+and the induced phase voltage doubles as well.
+
+00:00:29.874 --> 00:00:32.999
+Field current controls flux, but as iron saturates
+
+00:00:32.999 --> 00:00:36.515
+each additional ampere produces
+a smaller increase in flux.
+
+00:00:37.055 --> 00:00:39.915
+Use a measured open circuit curve at the specified
+
+00:00:39.915 --> 00:00:43.092
+speed to relate excitation current
+to the resulting terminal voltage.
+

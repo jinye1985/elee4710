@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 05  /  Force and motional voltage
+
+A push on a current    F = B ℓ i
+Imagine a vertical metal bar carrying current downward through a uniform magnetic field directed into the page. The magnetic force pushes the bar to the right, perpendicular to both the current and the field.
+
+What motion produces    e = B ℓ v
+Now move the bar to the right and let the magnetic field deflect the moving charges. Positive charge builds up at the top, creating a terminal voltage even with the circuit open.
+
+Follow the power    e i = F v
+With independent control of motion and current, reversing just the current reverses the force and leaves voltage unchanged. Multiply force by velocity to recover exactly the same converted power as induced voltage times current.
+
+Check your understanding
+Which quantity reverses if only the bar velocity reverses?
+
+The motional voltage changes sign. The imposed current and magnetic field still produce the same force.

@@ -1,0 +1,42 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.921
+Start with the electrical power entering all three
+
+00:00:02.921 --> 00:00:05.341
+phases of a motor operating at steady speed.
+
+00:00:05.881 --> 00:00:08.281
+After subtracting stator copper and core losses,
+
+00:00:08.281 --> 00:00:11.710
+the remaining power crosses
+the air gap into the rotor.
+
+00:00:12.790 --> 00:00:15.578
+If rotor core loss is negligible, the slip fraction
+
+00:00:15.578 --> 00:00:18.676
+of air gap power becomes heat
+in the rotor conductors.
+
+00:00:19.216 --> 00:00:22.310
+At four percent slip, ninety six percent of that
+
+00:00:22.310 --> 00:00:25.404
+air gap power becomes mechanical
+power inside the machine.
+
+00:00:26.484 --> 00:00:29.346
+Friction and windage take
+another share of converted power
+
+00:00:29.346 --> 00:00:32.208
+before the shaft delivers useful output to the load.
+
+00:00:32.748 --> 00:00:35.261
+Divide that shaft output by the original electrical
+
+00:00:35.261 --> 00:00:38.088
+input to find the efficiency of the entire motor.
+

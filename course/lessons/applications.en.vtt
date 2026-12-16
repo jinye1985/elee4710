@@ -1,0 +1,42 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.211
+A solar array, a wind turbine and a motor
+
+00:00:03.211 --> 00:00:05.922
+drive may all use converters
+for very different reasons.
+
+00:00:06.462 --> 00:00:09.149
+At each port, ask whether the voltage is
+
+00:00:09.149 --> 00:00:11.837
+direct or alternating and
+which quantities can change.
+
+00:00:12.917 --> 00:00:15.933
+A solar array produces direct current, but its
+
+00:00:15.933 --> 00:00:19.326
+preferred operating voltage changes
+with conditions at the panels.
+
+00:00:19.866 --> 00:00:22.954
+A grid inverter controls
+alternating current at its output
+
+00:00:22.954 --> 00:00:26.042
+while the system manages power drawn from the array.
+
+00:00:27.122 --> 00:00:29.578
+In a common motor drive, a rectifier and
+
+00:00:29.578 --> 00:00:32.034
+a direct current link feed a controlled inverter.
+
+00:00:32.574 --> 00:00:35.192
+That intermediate link allows the motor frequency to
+
+00:00:35.192 --> 00:00:37.810
+change independently of the frequency at the wall.
+

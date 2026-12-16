@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.085
+A building needs water on the top floor,
+
+00:00:03.085 --> 00:00:06.317
+but its grid connection supplies
+electricity at a fixed frequency.
+
+00:00:06.857 --> 00:00:09.490
+Follow the energy from the utility connection to
+
+00:00:09.490 --> 00:00:12.453
+the pump shaft and identify where it changes form.
+
+00:00:13.533 --> 00:00:16.679
+The network delivers electricity,
+while a power converter
+
+00:00:16.679 --> 00:00:19.825
+adjusts the electrical conditions
+at the motor terminals.
+
+00:00:20.365 --> 00:00:23.058
+Inside the motor, electric currents interact with a
+
+00:00:23.058 --> 00:00:25.752
+magnetic field to produce torque at the shaft.
+
+00:00:26.832 --> 00:00:29.668
+At steady speed, the shaft delivers less power
+
+00:00:29.668 --> 00:00:32.858
+than the drive draws because
+several components dissipate heat.
+
+00:00:33.398 --> 00:00:35.825
+Draw a boundary around just the motor
+
+00:00:35.825 --> 00:00:38.599
+and decide which losses belong
+inside your calculation.
+

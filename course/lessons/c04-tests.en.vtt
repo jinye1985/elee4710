@@ -1,0 +1,48 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.966
+With the secondary open in
+the model, a small excitation
+
+00:00:03.966 --> 00:00:07.431
+current flows while the core experiences
+its normal alternating flux.
+
+00:00:07.971 --> 00:00:10.117
+The wattmeter reading then approximates core loss
+
+00:00:10.117 --> 00:00:12.569
+because winding heating is small at this current.
+
+00:00:13.649 --> 00:00:16.375
+In the short circuit test
+record, substantial winding
+
+00:00:16.375 --> 00:00:19.442
+current appears together with a
+much smaller applied voltage.
+
+00:00:19.982 --> 00:00:23.536
+At rated frequency the reduced
+flux makes core loss small,
+
+00:00:23.536 --> 00:00:26.379
+so the wattmeter reading mainly
+represents winding heating.
+
+00:00:27.459 --> 00:00:30.907
+Divide measured power by current
+squared for equivalent resistance,
+
+00:00:30.907 --> 00:00:34.356
+and divide voltage by current
+for the impedance magnitude.
+
+00:00:34.896 --> 00:00:38.413
+Subtract resistance squared from
+impedance magnitude squared and take the
+
+00:00:38.413 --> 00:00:41.931
+square root to recover leakage
+reactance on the measured side.
+

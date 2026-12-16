@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 03  /  Balancing currents and voltages
+
+Choose the reference arrows    Sum of currents at node = 0
+At a circuit junction, choose an arrow for each branch before writing an equation for the currents. Count incoming currents with one sign and outgoing currents with the opposite sign so charge does not accumulate.
+
+Keep phase information    Iout = I₁ + I₂
+For alternating currents at one frequency, add the signed complex phasors to preserve their timing differences. Two currents with identical magnitudes may cancel completely if their phases differ by half a cycle.
+
+Walk around a loop    Sum of voltage changes = 0
+In the lumped circuit model, traverse a closed loop and count each voltage rise or drop with its sign. Returning to the starting node must restore its original potential, providing a useful check on your equation.
+
+Check your understanding
+Two equal currents enter a node 180° apart. What is their phasor sum?
+
+Zero. Their instantaneous currents cancel at every instant for equal frequency and amplitude.

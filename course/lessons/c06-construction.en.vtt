@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.728
+A coil on the rotor passes under successive magnetic
+
+00:00:03.728 --> 00:00:06.955
+poles as the shaft turns inside a stationary field.
+
+00:00:07.495 --> 00:00:10.165
+The voltage induced in that individual coil changes
+
+00:00:10.165 --> 00:00:12.836
+direction every half turn in this simple machine.
+
+00:00:13.916 --> 00:00:16.456
+Each coil end connects to a copper segment
+
+00:00:16.456 --> 00:00:19.314
+that rotates past a pair of
+stationary carbon brushes.
+
+00:00:19.854 --> 00:00:23.866
+The brushes exchange segments just
+as the coil voltage reverses,
+
+00:00:23.866 --> 00:00:27.076
+keeping the same polarity
+across the external terminals.
+
+00:00:28.156 --> 00:00:30.571
+The voltage from one coil still falls to
+
+00:00:30.571 --> 00:00:33.287
+zero twice per revolution
+in the uniform field model.
+
+00:00:33.827 --> 00:00:36.750
+Distributing several coils
+around the rotor lets their
+
+00:00:36.750 --> 00:00:40.039
+voltage peaks arrive at different
+times, smoothing the output.
+

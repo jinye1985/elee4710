@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 04  /  What the turns ratio changes
+
+Name the two windings    a = N₁ / N₂
+Define the turns ratio as the number of primary turns divided by the number of secondary turns. If the secondary has twice as many turns, the ratio is one half and the secondary voltage doubles.
+
+Follow the current    V₁ / V₂ = I₂ / I₁
+An ideal transformer transfers all the incoming power to the load without dissipating any in its windings or core. Doubling voltage therefore halves the delivered current magnitude for the same apparent power passing through the transformer.
+
+Look back from the source    Z(input) = a² Z(load)
+The source sees a transformed impedance because the primary voltage and primary current scale in opposite directions. In this example, halving the voltage and doubling the current on the primary side gives one quarter of the load impedance.
+
+Check your understanding
+If an ideal transformer doubles secondary voltage, what is the delivered current compared with primary current?
+
+The secondary current magnitude is half the primary current magnitude because the ideal transformer conserves apparent power.

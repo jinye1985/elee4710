@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.802
+Draw a horizontal real axis
+and a vertical imaginary axis,
+
+00:00:03.802 --> 00:00:06.444
+then mark a point using two signed coordinates.
+
+00:00:06.984 --> 00:00:10.200
+A negative horizontal component moves left, while a
+
+00:00:10.200 --> 00:00:13.416
+positive vertical component
+moves upward from the origin.
+
+00:00:14.496 --> 00:00:16.528
+The distance from the origin follows from
+
+00:00:16.528 --> 00:00:18.850
+the right triangle formed by the two components.
+
+00:00:19.390 --> 00:00:22.321
+To find direction, check both
+signs because an ordinary
+
+00:00:22.321 --> 00:00:25.578
+inverse tangent can put the
+angle in the wrong quadrant.
+
+00:00:26.658 --> 00:00:29.387
+For addition, combine the
+horizontal components together
+
+00:00:29.387 --> 00:00:32.115
+and then combine the vertical components together.
+
+00:00:32.655 --> 00:00:36.109
+For multiplication, multiply the
+magnitudes and add the angles,
+
+00:00:36.109 --> 00:00:38.796
+then check whether the direction makes sense.
+

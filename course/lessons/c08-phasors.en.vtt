@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.380
+Armature current creates a
+rotating magnetic field of its
+
+00:00:03.380 --> 00:00:06.259
+own that combines with the field from the rotor.
+
+00:00:06.799 --> 00:00:09.797
+For a round rotor in the linear approximation,
+
+00:00:09.797 --> 00:00:13.544
+synchronous reactance combines the
+effects of armature reaction and leakage.
+
+00:00:14.624 --> 00:00:17.369
+Choose the current arrow
+pointing out of the generator
+
+00:00:17.369 --> 00:00:20.115
+and use terminal phase voltage
+as the angle reference.
+
+00:00:20.655 --> 00:00:23.878
+To recover internal voltage, add
+the resistance and reactance
+
+00:00:23.878 --> 00:00:27.459
+drops to terminal voltage as
+vectors in the complex plane.
+
+00:00:28.539 --> 00:00:30.915
+The resistive drop follows the current direction,
+
+00:00:30.915 --> 00:00:34.309
+while the reactive drop leads
+that current by ninety degrees.
+
+00:00:34.849 --> 00:00:37.954
+Changing the power factor
+rotates both drops, so adding
+
+00:00:37.954 --> 00:00:41.060
+their magnitudes alone can give
+the wrong internal voltage.
+

@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.942
+A separately excited motor
+draws field current from an
+
+00:00:03.942 --> 00:00:07.385
+independent source, giving another
+way to control magnetic flux.
+
+00:00:07.925 --> 00:00:10.812
+In a shunt motor, the field winding spans the
+
+00:00:10.812 --> 00:00:14.020
+terminals and shares the same
+voltage as the armature branch.
+
+00:00:15.100 --> 00:00:17.474
+Connect the field winding in series with the
+
+00:00:17.474 --> 00:00:19.848
+armature and both windings carry the same current.
+
+00:00:20.388 --> 00:00:23.297
+Before magnetic saturation, doubling
+that current roughly doubles
+
+00:00:23.297 --> 00:00:26.205
+flux and gives about four times the torque.
+
+00:00:27.285 --> 00:00:30.042
+A compound machine combines a shunt field with
+
+00:00:30.042 --> 00:00:32.800
+a series field whose strength changes with load.
+
+00:00:33.340 --> 00:00:36.958
+Winding polarity determines whether
+their magnetic effects reinforce each
+
+00:00:36.958 --> 00:00:40.979
+other or whether the series
+field weakens the combined flux.
+

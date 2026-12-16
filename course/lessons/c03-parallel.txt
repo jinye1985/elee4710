@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 03  /  Adding branches with admittance
+
+Start from a shared voltage    Y = 1 / Z
+Parallel branches share the same terminal voltage, so calculate each branch current using that common reference. Admittance tells us how much current a branch draws per volt and is the reciprocal of impedance.
+
+Add the branch currents    Ytotal = Y₁ + Y₂ + Y₃
+The source current equals the phasor sum of the branch currents, which may point in different directions. Factoring out the common voltage leaves a simple sum of admittances, even when branch impedances differ.
+
+Cancel the reactive currents    IC leads • IL lags
+An ideal capacitor draws leading current while an ideal inductor draws lagging current at the same voltage. When those currents cancel exactly, the source supplies only the current drawn by the parallel resistor.
+
+Check your understanding
+At ideal parallel resonance, is the current in each reactive branch zero?
+
+No. Inductor and capacitor currents may be large and opposite while the source supplies only the resistive branch.

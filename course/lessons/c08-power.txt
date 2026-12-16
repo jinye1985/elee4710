@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 08  /  Real and reactive power exchange
+
+Fix the assumptions    P = (3 V E / Xₛ) sin δ
+Consider a balanced round rotor generator connected to a bus with fixed voltage and frequency, neglecting winding resistance. At fixed excitation, outgoing real power varies with the sine of the electrical angle by which internal voltage leads terminal voltage.
+
+Look along the voltage axis    Q = 0 when E cos δ = V
+Reactive power depends on how much of the internal voltage lies along the terminal voltage direction. When that projection equals the terminal phase voltage, reactive exchange vanishes even though real power can still flow.
+
+Separate the two exchanges    δ = 0   →   P = 0
+Now set the angle to zero and raise the internal voltage magnitude above the terminal phase voltage. The generator supplies reactive power while delivering zero real power, a useful prediction of this ideal lossless model.
+
+Check your understanding
+Can an ideal synchronous generator exchange reactive power at zero load angle?
+
+Yes. If internal and terminal voltage magnitudes differ, the current is purely reactive in the lossless model at zero load angle.

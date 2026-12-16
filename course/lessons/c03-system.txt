@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 03  /  Power factor and efficiency
+
+Read a one-line diagram    Source → line → load
+A single line on a balanced three phase diagram represents all three phases of a connection. Before calculating losses, identify whether each resistance belongs to one conductor and whether each power label covers all phases.
+
+Separate two ratios    η = real output / real input
+Efficiency asks what fraction of the real input reaches the useful output across a chosen boundary. Power factor asks how much apparent power the supply must provide to deliver a given amount of real power.
+
+Follow a change upstream    Pline loss = 3 I² R
+At fixed receiving voltage and real power, a lower lagging power factor requires a larger line current. That higher current increases conductor heating, so the source must deliver more real power to serve the same load.
+
+Check your understanding
+Can an efficient motor have a low power factor?
+
+Yes. Efficiency compares shaft power with real input power. Power factor compares real input power with apparent input power.

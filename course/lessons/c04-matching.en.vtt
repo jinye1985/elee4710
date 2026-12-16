@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.456
+Consider a fixed sinusoidal voltage source with a
+
+00:00:03.456 --> 00:00:06.781
+series resistance supplying a load
+through an ideal transformer.
+
+00:00:07.321 --> 00:00:10.154
+A very small reflected load receives little voltage,
+
+00:00:10.154 --> 00:00:12.987
+while a very large one draws little current.
+
+00:00:14.067 --> 00:00:17.648
+For purely resistive elements,
+the load receives maximum power
+
+00:00:17.648 --> 00:00:21.230
+when its reflected resistance equals
+the internal source resistance.
+
+00:00:21.770 --> 00:00:25.090
+If the physical load has nine
+times that resistance, a primary
+
+00:00:25.090 --> 00:00:28.411
+to secondary turns ratio of one
+to three achieves the match.
+
+00:00:29.491 --> 00:00:32.173
+At the matching point, the same primary current
+
+00:00:32.173 --> 00:00:35.191
+passes through two equal resistances
+in the equivalent circuit.
+
+00:00:35.731 --> 00:00:38.987
+The internal source resistance
+dissipates as much power as
+
+00:00:38.987 --> 00:00:42.605
+the load receives, leaving an
+overall efficiency of fifty percent.
+

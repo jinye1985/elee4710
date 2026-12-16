@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 06  /  What limits starting current?
+
+Start with a stationary rotor    At rest • E = 0
+A stationary rotor produces no rotational voltage to oppose the voltage applied across the armature circuit. Dividing supply voltage by the small armature resistance predicts a potentially large current if inductance is neglected.
+
+Separate two time scales    Inductance • inertia
+In an initially unenergized winding, inductance keeps the current continuous at the instant the switch closes. Current can then rise quickly while mechanical inertia keeps speed close to zero during that first electrical response.
+
+Control the rise    Reduce voltage • limit current
+A controlled drive can reduce the initial armature voltage, limiting current until the rotor gains speed. As rotation builds opposing voltage, the drive can increase applied voltage while maintaining the desired current and torque.
+
+Check your understanding
+Does the resistance-only estimate give the exact current at switch closure with finite inductance?
+
+No. Current starts at its previous value. The resistance-only estimate ignores the short electrical transient.

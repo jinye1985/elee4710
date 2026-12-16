@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 01  /  Which way does power flow?
+
+Read the meter    Grid + solar = load
+Consider a building that uses sixty kilowatts while its rooftop array supplies thirty five kilowatts. If storage is idle and local losses are negligible, the meter records twenty five kilowatts entering from the grid.
+
+Add a storage branch    Import = demand − local supply
+Now let storage supply another ten kilowatts at the same bus while sunlight and demand remain unchanged. The import falls to fifteen kilowatts because less power must cross the meter to serve the building.
+
+Watch the sign    Negative import means export
+If generation exceeds local demand and the surplus can flow outward, the sign of imported power reverses. A negative reading describes a direction relative to our chosen reference, so label the reference before calculating.
+
+Check your understanding
+What changes when storage charges from surplus solar power?
+
+Charging raises local demand and reduces export. The magnitude depends on the charging power and losses.

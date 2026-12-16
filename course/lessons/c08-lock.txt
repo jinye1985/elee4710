@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 08  /  Changing load without changing speed
+
+Speed follows frequency    nₛ = 120 f / poles
+Connect a synchronous machine to a system with fixed frequency and suppose the rotor stays in step. The supply frequency and pole count then fix the average steady speed even when shaft loading changes.
+
+A shift in angle    More motor load → more lag
+A small increase in motor load briefly slows the rotor and shifts it farther behind the rotating reference. The larger lag produces extra electromagnetic torque on the usual stable branch, restoring synchronous speed at a new angle.
+
+Distinguish two kinds of angle    Electrical angle = pole pairs × θ
+Measure electrical load angle from terminal voltage to internal voltage, taking a leading internal voltage as positive. With four poles, one mechanical degree of relative displacement corresponds to two electrical degrees because the rotor has two pole pairs.
+
+Check your understanding
+At fixed excitation and bus voltage, what changes after a small load increase on a motor that remains synchronized to the grid?
+
+The steady speed returns to the same value. The rotor settles farther behind the rotating reference to produce additional torque.

@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 02  /  The magnetic circuit model
+
+What drives the flux?    MMF = N I
+A winding carrying current provides a magnetic driving quantity called magnetomotive force, measured in ampere turns. Imagine following a closed path through the core and counting the current enclosed by that path.
+
+What opposes the flux?    Reluctance = length / (μ A)
+A longer magnetic path needs more excitation to maintain a given flux through the same cross section. A larger area or higher permeability reduces the reluctance of a uniform segment in the linear model.
+
+Use the analogy carefully    Φ = MMF / reluctance
+Divide the winding's magnetomotive force by total reluctance to predict the flux in a single path. An ideal reluctance describes the field required for flux, while an electrical resistance dissipates energy as heat.
+
+Check your understanding
+What happens to flux when reluctance doubles at fixed current and turns?
+
+Flux halves in the linear model because the winding supplies the same magnetomotive force.

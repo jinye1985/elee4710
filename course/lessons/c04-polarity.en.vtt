@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.991
+Transformer dots identify
+corresponding winding ends that share
+
+00:00:03.991 --> 00:00:07.919
+the same instantaneous polarity
+under the ideal coupling convention.
+
+00:00:08.459 --> 00:00:11.512
+When one dotted end becomes negative relative to its
+
+00:00:11.512 --> 00:00:14.566
+opposite end, the other winding
+follows the same change.
+
+00:00:15.646 --> 00:00:18.357
+Imagine two equal secondary
+voltage phasors measured from
+
+00:00:18.357 --> 00:00:21.067
+the same reference point in a circuit diagram.
+
+00:00:21.607 --> 00:00:24.191
+When the phasors point in the same direction,
+
+00:00:24.191 --> 00:00:27.099
+subtracting one from the other
+gives zero voltage difference.
+
+00:00:28.179 --> 00:00:30.411
+Reversing one winding in the model rotates
+
+00:00:30.411 --> 00:00:32.962
+its voltage phasor through
+one hundred eighty degrees.
+
+00:00:33.502 --> 00:00:36.653
+The resulting difference doubles
+in magnitude, explaining why a
+
+00:00:36.653 --> 00:00:40.155
+mismatch can drive circulating
+current even with no external load.
+

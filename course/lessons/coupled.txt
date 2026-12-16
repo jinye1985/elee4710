@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 02  /  When two windings share flux
+
+A shared path    M = k √(L₁ L₂)
+Changing current in one winding can induce a voltage in another winding that shares its magnetic flux. The coupling coefficient describes how closely the windings are linked, with unity representing ideal coupling.
+
+Use the dots    Aiding • L₁ + L₂ + 2M
+Trace the series current and mark whether it enters the dotted terminal of each winding. When it enters both dots, the magnetic effects reinforce each other and the mutual term adds twice.
+
+Reverse one winding    Opposing • L₁ + L₂ − 2M
+If current enters one dotted terminal and leaves the other, the winding contributions oppose one another. For unequal turns, some net excitation remains even when the two windings link exactly the same core flux.
+
+Check your understanding
+For equal ideal windings with perfect coupling, what is the series-opposing inductance?
+
+The ideal value is zero because the ampere-turns cancel. Real leakage gives a nonzero residual.

@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.669
+For a fixed field, rotational speed sets the
+
+00:00:03.669 --> 00:00:07.234
+internal voltage while armature current
+sets the electromagnetic torque.
+
+00:00:07.774 --> 00:00:10.572
+Define positive current as flowing into the positive
+
+00:00:10.572 --> 00:00:13.370
+terminal and keep that direction
+throughout the analysis.
+
+00:00:14.450 --> 00:00:17.783
+In forward motoring, terminal
+voltage exceeds internal voltage
+
+00:00:17.783 --> 00:00:21.532
+and the difference drives current
+through the armature resistance.
+
+00:00:22.072 --> 00:00:25.061
+Push the shaft fast enough and internal voltage
+
+00:00:25.061 --> 00:00:28.051
+overtakes the supply, reversing
+both current and torque.
+
+00:00:29.131 --> 00:00:32.016
+With speed still positive and torque now negative,
+
+00:00:32.016 --> 00:00:35.261
+the machine draws mechanical
+power from the external drive.
+
+00:00:35.801 --> 00:00:37.877
+Some power heats the winding and the remainder
+
+00:00:37.877 --> 00:00:40.213
+flows back to a source capable of accepting it.
+

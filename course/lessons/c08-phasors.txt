@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 08  /  Building the voltage phasor
+
+A field from the armature    Xₛ = X(reaction) + X(leakage)
+Armature current creates a rotating magnetic field of its own that combines with the field from the rotor. For a round rotor in the linear approximation, synchronous reactance combines the effects of armature reaction and leakage.
+
+Follow the current arrow    E = V + (R + jXₛ) I
+Choose the current arrow pointing out of the generator and use terminal phase voltage as the angle reference. To recover internal voltage, add the resistance and reactance drops to terminal voltage as vectors in the complex plane.
+
+Rotate the correct vector    Reactance drop leads I by 90°
+The resistive drop follows the current direction, while the reactive drop leads that current by ninety degrees. Changing the power factor rotates both drops, so adding their magnitudes alone can give the wrong internal voltage.
+
+Check your understanding
+Which phasor sets the direction of the synchronous reactance drop?
+
+The current phasor does. The reactance drop leads current by ninety degrees, so its angle to terminal voltage depends on power factor.

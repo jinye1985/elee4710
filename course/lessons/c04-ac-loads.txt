@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 04  /  Which way does the current shift?
+
+Read the impedance angle    Current angle = −impedance angle
+Choose the secondary voltage as your phase reference and divide its phasor by the complex load impedance. Positive inductive reactance gives a lagging current, while negative capacitive reactance gives a leading current for a passive load.
+
+Separate real and reactive power    S = V I* = P + jQ
+Use the complex conjugate of the current phasor when multiplying by voltage to obtain complex power. For the same resistance, reversing the sign of reactance reverses reactive power while leaving real power unchanged at fixed voltage.
+
+Trace the angle through the core    Input power factor = load PF
+Referring a load to the primary multiplies its resistance and reactance by the same positive factor. Their relative proportions stay unchanged, so an ideal transformer preserves both the power factor and its leading or lagging character.
+
+Check your understanding
+Does changing the ideal turns ratio correct a lagging load power factor?
+
+No. A positive real impedance scale changes magnitude while leaving the load impedance angle unchanged.

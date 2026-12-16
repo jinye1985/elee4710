@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 02  /  Field, flux and linkage
+
+Start with the excitation    H ≈ N I / path length
+In a nearly uniform closed core, divide the winding's ampere turns by the mean magnetic path length. The result describes magnetic field intensity, measured in amperes per meter along the path.
+
+Ask how the material responds    B = μ H
+In a linear material, permeability converts field intensity into flux density, which we measure in teslas. For a uniform field normal to the cross section, multiply flux density by area to get flux in webers.
+
+Count the linked turns    Φ = B A     λ = N Φ
+Flux describes what passes through one surface, while linkage counts the flux passing through each turn of a winding. If every turn links the same flux, multiplying by the number of turns gives the total linkage.
+
+Check your understanding
+A fixed flux links every turn. What happens to linkage when the turns double?
+
+Linkage doubles because it counts the same flux once for each linked turn.

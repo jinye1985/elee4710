@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 07  /  Slip depends on the reference frame
+
+Set the speed of the field    nₛ = 120 f / poles
+Supply frequency and the total number of magnetic poles determine the mechanical speed of the rotating field. Doubling the pole count at the same supply frequency halves this speed because each revolution spans twice as many electrical cycles.
+
+Measure the shortfall    s = (nₛ − n) / nₛ
+Slip measures the difference between field speed and rotor speed as a fraction of synchronous speed. At four percent slip, the rotor material turns at ninety six percent of field speed in the same direction.
+
+Change the viewpoint    Rotor speed + slip speed = nₛ
+Seen from the rotor, its own current pattern travels forward at the remaining four percent of synchronous speed. Add that motion to the rotor speed and both magnetic patterns move together relative to the stationary stator.
+
+Check your understanding
+If the rotor turns at 96 percent of synchronous speed, how fast does the rotor field turn relative to the stator?
+
+It turns at synchronous speed. Relative to the rotor, the field advances by the missing 4 percent.

@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.767
+At a circuit junction, choose an arrow for
+
+00:00:02.767 --> 00:00:05.318
+each branch before writing an
+equation for the currents.
+
+00:00:05.858 --> 00:00:09.016
+Count incoming currents with
+one sign and outgoing currents
+
+00:00:09.016 --> 00:00:12.174
+with the opposite sign so
+charge does not accumulate.
+
+00:00:13.254 --> 00:00:16.215
+For alternating currents at one frequency, add the
+
+00:00:16.215 --> 00:00:19.175
+signed complex phasors to preserve
+their timing differences.
+
+00:00:19.715 --> 00:00:22.484
+Two currents with identical
+magnitudes may cancel completely
+
+00:00:22.484 --> 00:00:25.253
+if their phases differ by half a cycle.
+
+00:00:26.333 --> 00:00:28.934
+In the lumped circuit model, traverse a closed loop
+
+00:00:28.934 --> 00:00:31.825
+and count each voltage rise or drop with its sign.
+
+00:00:32.365 --> 00:00:35.684
+Returning to the starting node must
+restore its original potential,
+
+00:00:35.684 --> 00:00:38.007
+providing a useful check on your equation.
+

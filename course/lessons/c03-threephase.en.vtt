@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.347
+A balanced three phase source supplies three equal
+
+00:00:03.347 --> 00:00:06.549
+sinusoidal voltages separated
+by one third of a cycle.
+
+00:00:07.089 --> 00:00:10.559
+The sum of three balanced
+fundamental phase currents is zero,
+
+00:00:10.559 --> 00:00:13.335
+so an ideal neutral carries no fundamental current.
+
+00:00:14.415 --> 00:00:17.248
+In a wye connection, a line voltage is the
+
+00:00:17.248 --> 00:00:20.081
+phasor difference of two phase
+voltages sharing a neutral.
+
+00:00:20.621 --> 00:00:23.743
+In a delta connection each branch spans two lines,
+
+00:00:23.743 --> 00:00:26.519
+so its voltage already equals the line voltage.
+
+00:00:27.599 --> 00:00:30.271
+Total real power equals three times the power
+
+00:00:30.271 --> 00:00:33.276
+absorbed by one phase of a balanced sinusoidal load.
+
+00:00:33.816 --> 00:00:36.526
+When using line voltage and line current magnitudes,
+
+00:00:36.526 --> 00:00:39.574
+use the power factor angle of a load phase.
+

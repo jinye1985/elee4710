@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.214
+A battery supplies a voltage with fixed polarity,
+
+00:00:03.214 --> 00:00:06.607
+yet a motor drive may need an
+alternating terminal voltage.
+
+00:00:07.147 --> 00:00:10.084
+An inverter creates that change
+electronically by choosing which
+
+00:00:10.084 --> 00:00:13.021
+battery terminal connects to each end of the load.
+
+00:00:14.101 --> 00:00:17.125
+In an ideal full bridge, one
+diagonal pair connects terminal
+
+00:00:17.125 --> 00:00:20.452
+A to the positive rail and B to the negative rail.
+
+00:00:20.992 --> 00:00:24.139
+With the opposite diagonal
+conducting, the source polarity
+
+00:00:24.139 --> 00:00:27.680
+stays fixed while the voltage
+across the load reverses.
+
+00:00:28.760 --> 00:00:31.193
+For a resistor, current reverses with voltage,
+
+00:00:31.193 --> 00:00:34.321
+but an inductor resists a sudden change in current.
+
+00:00:34.861 --> 00:00:37.270
+Follow the voltage first, then use the properties
+
+00:00:37.270 --> 00:00:39.679
+of the load to predict the current waveform.
+

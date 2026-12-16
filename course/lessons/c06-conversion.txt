@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 06  /  One model for two power directions
+
+Separate speed from current    E = k ω     T = k I
+For a fixed field, rotational speed sets the internal voltage while armature current sets the electromagnetic torque. Define positive current as flowing into the positive terminal and keep that direction throughout the analysis.
+
+Which voltage is larger?    I = (V − E) / R
+In forward motoring, terminal voltage exceeds internal voltage and the difference drives current through the armature resistance. Push the shaft fast enough and internal voltage overtakes the supply, reversing both current and torque.
+
+Check the direction of power    E I = T ω
+With speed still positive and torque now negative, the machine draws mechanical power from the external drive. Some power heats the winding and the remainder flows back to a source capable of accepting it.
+
+Check your understanding
+Can a machine generate while the shaft keeps turning forward?
+
+Yes. With positive terminal voltage, a sufficiently high forward speed can raise internal voltage above the supply and reverse armature current.

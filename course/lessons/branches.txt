@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 02  /  How magnetic flux divides
+
+Start at the junction    Φtotal = Φleft + Φright
+In a three legged core, the central limb carries flux toward a junction with two possible return paths. Ignoring leakage, the incoming flux equals the sum of the two returning fluxes at that junction.
+
+Compare the return paths    Same drop across both branches
+Both branches connect the same two junctions, so their magnetic potential differences must be equal. With no additional windings on those branches, the lower reluctance path carries the larger share of the flux.
+
+Include the shared limb    Rtotal = Rcenter + (RL ∥ RR)
+Combine the return paths in parallel before adding the reluctance of the center limb in series. Changing one branch also changes total flux at fixed excitation, so recalculate the shared drop before splitting the flux.
+
+Check your understanding
+Two return paths have reluctances R and 3R. Which carries more flux?
+
+The path with reluctance R carries three times the flux of the other path, or three quarters of the total.

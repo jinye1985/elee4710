@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.297
+Under the passive load
+convention, multiply the voltage
+
+00:00:03.297 --> 00:00:06.444
+phasor by the complex conjugate
+of the current phasor.
+
+00:00:06.984 --> 00:00:10.299
+Using root mean square values
+gives complex power with
+
+00:00:10.299 --> 00:00:13.614
+an angle equal to voltage angle minus current angle.
+
+00:00:14.694 --> 00:00:18.758
+The horizontal component describes
+average power absorbed by the load,
+
+00:00:18.758 --> 00:00:21.602
+while the vertical component
+describes reactive power.
+
+00:00:22.142 --> 00:00:25.392
+A lagging inductive load has
+positive reactive power,
+
+00:00:25.392 --> 00:00:29.049
+and a leading capacitive load
+has negative reactive power.
+
+00:00:30.129 --> 00:00:33.473
+Reducing the magnitude of
+net reactive power shortens
+
+00:00:33.473 --> 00:00:36.817
+the power triangle's hypotenuse at fixed real power.
+
+00:00:37.357 --> 00:00:40.248
+At the same supply voltage, this reduces the current
+
+00:00:40.248 --> 00:00:43.139
+required from the source and
+can lower feeder heating.
+

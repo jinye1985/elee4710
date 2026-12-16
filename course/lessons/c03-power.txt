@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 03  /  Reading the power triangle
+
+Keep the conjugate    S = V I* = P + j Q
+Under the passive load convention, multiply the voltage phasor by the complex conjugate of the current phasor. Using root mean square values gives complex power with an angle equal to voltage angle minus current angle.
+
+Read the two components    P in watts • Q in vars
+The horizontal component describes average power absorbed by the load, while the vertical component describes reactive power. A lagging inductive load has positive reactive power, and a leading capacitive load has negative reactive power.
+
+Predict the supply current    Power factor = P / apparent power
+Reducing the magnitude of net reactive power shortens the power triangle's hypotenuse at fixed real power. At the same supply voltage, this reduces the current required from the source and can lower feeder heating.
+
+Check your understanding
+Does a shunt capacitor reduce the real power of an unchanged idealized load at fixed voltage?
+
+No. It supplies local reactive power and can reduce upstream current. The original load still draws the same real power.

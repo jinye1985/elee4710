@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 02  /  Saturation, memory and loss
+
+Read the slope    Incremental response = ΔB / ΔH
+Begin where the magnetization curve rises steeply and notice how much extra flux density a small current change produces. Near saturation the curve flattens, so increasing the current further produces a much smaller change in flux density.
+
+Trace a complete cycle    Loop area → energy per volume
+When excitation reverses, an iron core can follow a different path back because its magnetization depends on its history. The area inside a complete hysteresis loop represents the energy dissipated per unit volume in that cycle.
+
+Separate another loss    Laminations restrict eddy currents
+Changing flux also induces circulating currents in a conducting core, and those currents dissipate heat. Thin insulated laminations restrict the available current paths, which helps reduce this second source of core loss.
+
+Check your understanding
+Why can a constant-permeability model overpredict flux at high current?
+
+Near saturation the slope of the magnetization curve falls. Extra excitation then adds much less flux than the low-field model predicts.

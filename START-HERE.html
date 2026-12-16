@@ -1062,7 +1062,7 @@ function home(){
  <div class="strip split"><div><b>Working offline?</b> Your practice stays in this browser. Keep a backup before moving the course.</div>${link('My progress','#progress')}</div>`
 }
 function chapter(i){
- const extra=({2:'<a href="course/chapter-02/pilot.html">Air gaps · video lesson</a> · <a href="course/chapter-02/air-gap-lab.html">Interactive lab</a> · <a href="course/chapter-02/practice.html">Numerical practice</a> · <a href="course/chapter-02/homework.html">Written homework</a>',3:'<a href="course/teaching/lab-1.html">Lab 1 · AC measurements</a>',4:'<a href="course/teaching/lab-2.html">Lab 2 · Transformer tests</a>',6:'<a href="course/teaching/lab-3.html">Lab 3 · DC machines</a>'})[i];
+ const extra=({2:'<a href="course/chapter-02/pilot.html">Air gaps · video lesson</a> · <a href="course/chapter-02/air-gap-lab.html">Interactive lab</a> · <a href="course/chapter-02/practice.html">Numerical practice</a>',3:'<a href="course/teaching/lab-1.html">Lab 1 · AC measurements</a>',4:'<a href="course/teaching/lab-2.html">Lab 2 · Transformer tests</a>',6:'<a href="course/teaching/lab-3.html">Lab 3 · DC machines</a>'})[i];
  return `<p class="lineage"><a href="#home">All chapters</a> &nbsp; / &nbsp; Chapter ${pad(i)}</p>
  <section class="chapter-intro">${label('Chapter '+pad(i))}<h1>${names[i]}</h1><p class="lede">${tags[i]}</p></section>
  <div class="grid"><section class="panel"><video preload="metadata" class="media" controls playsinline aria-label="Chapter overview" src="course/videos/${i<3?'Chap':'chap'}${i}film.mp4"></video>

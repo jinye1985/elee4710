@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 07  /  Motoring, generating and braking
+
+Choose a positive direction    Motoring • 0 < s < 1
+Take the rotating field direction as positive and count power entering the rotor across the air gap as positive. When the rotor follows the field at a lower positive speed, positive electromagnetic torque delivers mechanical power.
+
+Pass synchronous speed    Generating • s < 0
+An external drive can push the rotor beyond synchronous speed, producing negative slip and a torque opposing rotation. Power now crosses the gap toward the stator, with net electrical export possible once the drive covers all losses.
+
+Rotate against the field    Plugging • s > 1
+If the rotor instead turns against the field, slip exceeds one and electromagnetic torque opposes the actual motion. In this braking region, electrical input and mechanical input both contribute to rotor heating in the ideal conversion model.
+
+Check your understanding
+Why is rotor copper loss positive during induction generation?
+
+Slip and air-gap power are both negative under the stated references, so their product remains positive.

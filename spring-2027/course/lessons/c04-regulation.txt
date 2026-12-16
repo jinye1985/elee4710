@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 04  /  Can voltage regulation be negative?
+
+Define the comparison    Regulation = (V₀ − V) / V
+Keep primary voltage and frequency fixed and compare secondary voltage magnitudes with the load connected and removed. Subtract the loaded value from the unloaded value and divide by the loaded value to obtain fractional regulation.
+
+Build the voltage drop    E ≈ V + I (R + jX)
+Use the loaded terminal voltage as the reference and add the series impedance drop as a phasor. The resistive part points along current, and the reactive part points ninety degrees ahead of current.
+
+Predict the sign    Leading current can raise voltage
+When current leads terminal voltage, the reactive drop has a component pointing opposite to the terminal voltage. If that effect dominates, loaded voltage exceeds unloaded voltage and the calculated regulation becomes negative.
+
+Check your understanding
+What does negative regulation imply about secondary voltage when the load is removed?
+
+At unchanged primary voltage and frequency, the secondary voltage magnitude falls when the load is removed.

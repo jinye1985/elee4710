@@ -1,0 +1,50 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.459
+For balanced operation, model
+one phase and refer the
+
+00:00:03.459 --> 00:00:06.746
+rotor quantities to the stator
+through the effective turns ratio.
+
+00:00:07.286 --> 00:00:10.190
+Using the stator frequency
+throughout the circuit lets us
+
+00:00:10.190 --> 00:00:13.416
+account for changing rotor speed
+with a slip dependent resistance.
+
+00:00:14.496 --> 00:00:17.509
+The first resistance represents
+the rotor winding, where current
+
+00:00:17.509 --> 00:00:20.522
+heats the conductor even when
+the shaft is stationary.
+
+00:00:21.062 --> 00:00:24.252
+The remaining term represents power
+converted into mechanical form
+
+00:00:24.252 --> 00:00:27.796
+and falls to zero at standstill,
+where slip equals one.
+
+00:00:28.876 --> 00:00:32.268
+As positive slip approaches
+zero, the effective rotor
+
+00:00:32.268 --> 00:00:36.085
+resistance becomes very large while
+applied voltage remains finite.
+
+00:00:36.625 --> 00:00:39.713
+The rotor branch approaches
+an open circuit, although the
+
+00:00:39.713 --> 00:00:42.802
+stator still draws current to
+establish the magnetic field.
+

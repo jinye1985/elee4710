@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.933
+A single line on a balanced three phase
+
+00:00:02.933 --> 00:00:05.365
+diagram represents all three phases of a connection.
+
+00:00:05.905 --> 00:00:09.430
+Before calculating losses, identify
+whether each resistance belongs to
+
+00:00:09.430 --> 00:00:13.347
+one conductor and whether each
+power label covers all phases.
+
+00:00:14.427 --> 00:00:17.376
+Efficiency asks what fraction of the real input
+
+00:00:17.376 --> 00:00:20.324
+reaches the useful output across a chosen boundary.
+
+00:00:20.864 --> 00:00:23.471
+Power factor asks how much apparent power the supply
+
+00:00:23.471 --> 00:00:26.368
+must provide to deliver a
+given amount of real power.
+
+00:00:27.448 --> 00:00:29.848
+At fixed receiving voltage and real power,
+
+00:00:29.848 --> 00:00:33.276
+a lower lagging power factor
+requires a larger line current.
+
+00:00:33.816 --> 00:00:36.566
+That higher current increases
+conductor heating, so the source
+
+00:00:36.566 --> 00:00:39.621
+must deliver more real power to serve the same load.
+

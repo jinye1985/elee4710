@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 01  /  Choosing a conversion path
+
+Identify the two ports    Source → conversion → load
+A solar array, a wind turbine and a motor drive may all use converters for very different reasons. At each port, ask whether the voltage is direct or alternating and which quantities can change.
+
+A source that varies    Solar DC → controlled AC
+A solar array produces direct current, but its preferred operating voltage changes with conditions at the panels. A grid inverter controls alternating current at its output while the system manages power drawn from the array.
+
+A load that varies    Fixed AC → DC → variable AC
+In a common motor drive, a rectifier and a direct current link feed a controlled inverter. That intermediate link allows the motor frequency to change independently of the frequency at the wall.
+
+Check your understanding
+Could a battery supply a lower DC bus through an inverter alone?
+
+An inverter produces AC. A suitable step-down DC converter supplies a lower DC voltage.

@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 01  /  Why transmit at high voltage?
+
+Hold the delivery fixed    P = √3 Vline Iline cos φ
+Suppose a balanced three phase line must deliver a fixed amount of real power at a given power factor. Doubling the receiving voltage cuts the required line current in half under those conditions.
+
+Square the current    Ploss = 3 I² Rphase
+Each conductor dissipates heat in proportion to its resistance and the square of the current it carries. Halving that current reduces the total conductor loss to one quarter if the resistances stay the same.
+
+Explain the two transformers    Step up → transmit → step down
+This is why a transmission system raises the voltage for distance, then lowers it near the load. Higher voltage also brings insulation and equipment costs, so the best voltage depends on the application.
+
+Check your understanding
+What happens to conductor loss when line voltage triples?
+
+At fixed power, power factor and resistance, current falls to one third and conductor loss to one ninth.

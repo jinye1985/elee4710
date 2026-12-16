@@ -1,0 +1,45 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.636
+Keep primary voltage and frequency fixed and compare
+
+00:00:03.636 --> 00:00:07.164
+secondary voltage magnitudes with
+the load connected and removed.
+
+00:00:07.704 --> 00:00:11.065
+Subtract the loaded value
+from the unloaded value and
+
+00:00:11.065 --> 00:00:14.426
+divide by the loaded value to
+obtain fractional regulation.
+
+00:00:15.506 --> 00:00:17.834
+Use the loaded terminal voltage as the reference
+
+00:00:17.834 --> 00:00:20.452
+and add the series impedance drop as a phasor.
+
+00:00:20.992 --> 00:00:23.581
+The resistive part points along current, and the
+
+00:00:23.581 --> 00:00:26.170
+reactive part points ninety
+degrees ahead of current.
+
+00:00:27.250 --> 00:00:30.146
+When current leads terminal
+voltage, the reactive drop
+
+00:00:30.146 --> 00:00:33.403
+has a component pointing opposite
+to the terminal voltage.
+
+00:00:33.943 --> 00:00:36.967
+If that effect dominates, loaded voltage exceeds
+
+00:00:36.967 --> 00:00:40.422
+unloaded voltage and the calculated
+regulation becomes negative.
+

@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 03  /  Line and phase quantities
+
+See the symmetry    Equal magnitudes • 120° apart
+A balanced three phase source supplies three equal sinusoidal voltages separated by one third of a cycle. The sum of three balanced fundamental phase currents is zero, so an ideal neutral carries no fundamental current.
+
+Trace the connections    Wye • VL = √3 Vphase
+In a wye connection, a line voltage is the phasor difference of two phase voltages sharing a neutral. In a delta connection each branch spans two lines, so its voltage already equals the line voltage.
+
+Use one consistent pair    P = √3 VL IL cos φ
+Total real power equals three times the power absorbed by one phase of a balanced sinusoidal load. When using line voltage and line current magnitudes, use the power factor angle of a load phase.
+
+Check your understanding
+Which current equals the winding current in a balanced wye load?
+
+Line current equals phase current in a wye connection. Each line feeds one phase directly.

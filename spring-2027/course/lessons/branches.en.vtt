@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.362
+In a three legged core, the central limb carries
+
+00:00:03.362 --> 00:00:06.224
+flux toward a junction with
+two possible return paths.
+
+00:00:06.764 --> 00:00:09.492
+Ignoring leakage, the incoming flux equals the sum
+
+00:00:09.492 --> 00:00:12.220
+of the two returning fluxes at that junction.
+
+00:00:13.300 --> 00:00:15.993
+Both branches connect the same two junctions,
+
+00:00:15.993 --> 00:00:19.071
+so their magnetic potential
+differences must be equal.
+
+00:00:19.611 --> 00:00:22.496
+With no additional windings
+on those branches, the lower
+
+00:00:22.496 --> 00:00:25.381
+reluctance path carries the
+larger share of the flux.
+
+00:00:26.461 --> 00:00:28.992
+Combine the return paths in parallel before adding
+
+00:00:28.992 --> 00:00:31.523
+the reluctance of the center limb in series.
+
+00:00:32.063 --> 00:00:35.815
+Changing one branch also changes
+total flux at fixed excitation,
+
+00:00:35.815 --> 00:00:39.191
+so recalculate the shared drop
+before splitting the flux.
+

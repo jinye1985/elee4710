@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 07  /  What the rotor branch represents
+
+Use a single reference side    Rotor quantities → stator side
+For balanced operation, model one phase and refer the rotor quantities to the stator through the effective turns ratio. Using the stator frequency throughout the circuit lets us account for changing rotor speed with a slip dependent resistance.
+
+Separate two power terms    R / s = R + R (1 − s) / s
+The first resistance represents the rotor winding, where current heats the conductor even when the shaft is stationary. The remaining term represents power converted into mechanical form and falls to zero at standstill, where slip equals one.
+
+Approach synchronous speed    s → 0   •   branch current → 0
+As positive slip approaches zero, the effective rotor resistance becomes very large while applied voltage remains finite. The rotor branch approaches an open circuit, although the stator still draws current to establish the magnetic field.
+
+Check your understanding
+Does the entire effective rotor resistance represent winding heat?
+
+No. One term represents copper loss and the other represents mechanical conversion. Only the first corresponds to physical winding resistance.

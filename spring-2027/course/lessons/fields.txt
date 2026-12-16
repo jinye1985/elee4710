@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 02  /  Which way does the field turn?
+
+Look along the wire    Current out → counterclockwise
+Look straight at the end of a long wire carrying a steady current toward you. Point your right thumb toward yourself and curl your fingers to find the direction of the surrounding magnetic field.
+
+Choose a circular path    H = I / (2πr)
+In a uniform medium, symmetry makes the field equally strong everywhere on a circle centered on this wire. Double the radius and the same enclosed current now produces half the magnetic field intensity.
+
+Wind the wire into a coil    N turns → N I ampere-turns
+When several turns encircle a magnetic core in the same sense, their contributions around the core add. Trace the winding direction before multiplying current by the number of turns, especially when two coils share a core.
+
+Check your understanding
+What changes when the current reverses?
+
+The field circulates in the opposite direction. Its magnitude stays the same for equal current magnitude in a linear medium.

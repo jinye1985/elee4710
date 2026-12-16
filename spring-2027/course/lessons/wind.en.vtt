@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.150
+A wind turbine captures part of the moving
+
+00:00:03.150 --> 00:00:06.131
+air's energy and transfers
+mechanical power along a shaft.
+
+00:00:06.671 --> 00:00:09.834
+In this configuration a gearbox
+increases generator speed
+
+00:00:09.834 --> 00:00:13.393
+while reducing torque, with some
+power lost in transmission.
+
+00:00:14.473 --> 00:00:17.561
+As the wind and shaft speed change, the frequency
+
+00:00:17.561 --> 00:00:20.650
+produced by a variable speed
+generator can also change.
+
+00:00:21.190 --> 00:00:24.562
+The rectifier supplies a direct current link, and a
+
+00:00:24.562 --> 00:00:27.935
+controlled inverter delivers alternating
+current synchronized with the grid.
+
+00:00:29.015 --> 00:00:31.719
+A transformer adjusts voltage
+for the connection while
+
+00:00:31.719 --> 00:00:34.762
+the inverter controls the current
+delivered into the network.
+
+00:00:35.302 --> 00:00:38.593
+Trace the chain backward and
+identify which component sets
+
+00:00:38.593 --> 00:00:41.885
+the output frequency and which
+adjusts the voltage level.
+

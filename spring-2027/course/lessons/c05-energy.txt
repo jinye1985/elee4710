@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 05  /  Why a plunger pulls inward
+
+Change the overlap    More overlap → higher inductance
+Imagine sliding an iron plunger into a magnetic circuit while keeping both air gaps the same thickness. Greater overlap gives flux a wider path across each gap, reducing magnetic reluctance and increasing winding inductance.
+
+What stays fixed matters    F = ½ i² dL/dx
+To calculate force at a prescribed current, differentiate magnetic coenergy with respect to position while holding current fixed. For a linear magnetic material, the result depends on current squared and the local slope of inductance.
+
+Predict the pull    2 × current → 4 × force
+Doubling the current therefore quadruples the force, provided the core remains linear and the geometry stays fixed. With negligible iron reluctance, leakage and fringing, inductance is proportional to overlap here, so the pull stays constant at fixed current.
+
+Check your understanding
+Why does reversing the winding current keep the ideal pulling force in the same direction?
+
+The force depends on current squared and the slope of inductance with position. Reversing current leaves both unchanged.

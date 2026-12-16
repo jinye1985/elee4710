@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 04  /  Reading two transformer tests
+
+Read the open circuit record    Small current → small copper loss
+With the secondary open in the model, a small excitation current flows while the core experiences its normal alternating flux. The wattmeter reading then approximates core loss because winding heating is small at this current.
+
+Read the short circuit record    Low voltage → small core loss
+In the short circuit test record, substantial winding current appears together with a much smaller applied voltage. At rated frequency the reduced flux makes core loss small, so the wattmeter reading mainly represents winding heating.
+
+Recover the series parameters    R = P / I²     Z = V / I
+Divide measured power by current squared for equivalent resistance, and divide voltage by current for the impedance magnitude. Subtract resistance squared from impedance magnitude squared and take the square root to recover leakage reactance on the measured side.
+
+Check your understanding
+Why must the two test records identify which winding was energized?
+
+The calculated impedances initially refer to the energized winding. Refer them to one common side before combining them.

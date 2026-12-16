@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 02  /  A core with unequal sections
+
+Follow one unbroken path    Φ₁ = Φ₂
+Imagine two pieces of iron with different widths joined into a single closed path around a winding. Ignoring leakage, the same flux passes through both sections because it has nowhere else to go.
+
+Find the narrow section    B = Φ / A
+Dividing the common flux by each area reveals which section carries the greater flux density. The narrower section can reach saturation first, even when both pieces are made from the same material.
+
+Add the magnetic drops    N I = H₁ ℓ₁ + H₂ ℓ₂
+For each segment, multiply the local field intensity by the mean distance the path travels inside that segment. Add those contributions to find the required ampere turns, taking care to use meters and square meters consistently.
+
+Check your understanding
+If the cross-sectional area halves at fixed flux, what doubles?
+
+Flux density doubles. In linear material of constant permeability the local field intensity also doubles.

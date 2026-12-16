@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.443
+Picture a loop rotating at constant speed about
+
+00:00:03.443 --> 00:00:06.386
+a diameter perpendicular to
+a uniform magnetic field.
+
+00:00:06.926 --> 00:00:08.866
+Measure its angle from the field direction
+
+00:00:08.866 --> 00:00:11.083
+to an arrow drawn perpendicular to the loop.
+
+00:00:12.163 --> 00:00:14.535
+When that arrow aligns with the field,
+
+00:00:14.535 --> 00:00:17.584
+flux linkage reaches a maximum
+and briefly stops changing.
+
+00:00:18.124 --> 00:00:21.293
+A quarter turn later, linkage passes through zero
+
+00:00:21.293 --> 00:00:24.858
+most rapidly and generated voltage
+reaches its peak magnitude.
+
+00:00:25.938 --> 00:00:28.741
+Connect a resistive load and the induced current
+
+00:00:28.741 --> 00:00:31.894
+produces a reaction torque that
+opposes the imposed rotation.
+
+00:00:32.434 --> 00:00:35.639
+Maintaining constant speed now
+takes mechanical input power
+
+00:00:35.639 --> 00:00:38.843
+equal to the driving torque times angular speed.
+

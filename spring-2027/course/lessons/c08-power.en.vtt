@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:04.163
+Consider a balanced round
+rotor generator connected to a
+
+00:00:04.163 --> 00:00:07.826
+bus with fixed voltage and frequency,
+neglecting winding resistance.
+
+00:00:08.366 --> 00:00:12.192
+At fixed excitation, outgoing
+real power varies with the sine
+
+00:00:12.192 --> 00:00:16.400
+of the electrical angle by which
+internal voltage leads terminal voltage.
+
+00:00:17.480 --> 00:00:20.371
+Reactive power depends on how much of the
+
+00:00:20.371 --> 00:00:23.262
+internal voltage lies along the
+terminal voltage direction.
+
+00:00:23.802 --> 00:00:26.846
+When that projection equals
+the terminal phase voltage,
+
+00:00:26.846 --> 00:00:30.652
+reactive exchange vanishes even
+though real power can still flow.
+
+00:00:31.732 --> 00:00:34.682
+Now set the angle to zero and raise
+
+00:00:34.682 --> 00:00:38.001
+the internal voltage magnitude
+above the terminal phase voltage.
+
+00:00:38.541 --> 00:00:42.424
+The generator supplies reactive power
+while delivering zero real power,
+
+00:00:42.424 --> 00:00:45.530
+a useful prediction of this ideal lossless model.
+

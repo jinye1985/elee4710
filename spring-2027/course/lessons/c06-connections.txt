@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 06  /  How field connections change torque
+
+Trace the field supply    Independent supply or shared line
+A separately excited motor draws field current from an independent source, giving another way to control magnetic flux. In a shunt motor, the field winding spans the terminals and shares the same voltage as the armature branch.
+
+Follow a single current path    Series field • T ∝ I²
+Connect the field winding in series with the armature and both windings carry the same current. Before magnetic saturation, doubling that current roughly doubles flux and gives about four times the torque.
+
+Combine two fields    Cumulative or differential
+A compound machine combines a shunt field with a series field whose strength changes with load. Winding polarity determines whether their magnetic effects reinforce each other or whether the series field weakens the combined flux.
+
+Check your understanding
+If current doubles in an unsaturated series motor, what happens to torque?
+
+The field flux also approximately doubles, so torque rises to about four times its original value.

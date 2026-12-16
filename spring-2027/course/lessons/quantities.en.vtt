@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.385
+In a nearly uniform closed core, divide the
+
+00:00:03.385 --> 00:00:06.630
+winding's ampere turns by the
+mean magnetic path length.
+
+00:00:07.170 --> 00:00:09.563
+The result describes magnetic field intensity,
+
+00:00:09.563 --> 00:00:12.754
+measured in amperes per meter along the path.
+
+00:00:13.834 --> 00:00:17.044
+In a linear material, permeability
+converts field intensity
+
+00:00:17.044 --> 00:00:20.255
+into flux density, which we measure in teslas.
+
+00:00:20.795 --> 00:00:23.660
+For a uniform field normal to the cross section,
+
+00:00:23.660 --> 00:00:26.844
+multiply flux density by area to get flux in webers.
+
+00:00:27.924 --> 00:00:30.904
+Flux describes what passes through
+one surface, while linkage
+
+00:00:30.904 --> 00:00:34.216
+counts the flux passing through
+each turn of a winding.
+
+00:00:34.756 --> 00:00:36.974
+If every turn links the same flux,
+
+00:00:36.974 --> 00:00:40.143
+multiplying by the number of
+turns gives the total linkage.
+

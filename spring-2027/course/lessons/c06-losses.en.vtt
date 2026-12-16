@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.176
+Draw a boundary around the complete shunt motor,
+
+00:00:03.176 --> 00:00:05.852
+including its field winding
+and the rotating armature.
+
+00:00:06.392 --> 00:00:09.469
+The supply feeds both branches,
+so calculating electrical
+
+00:00:09.469 --> 00:00:12.545
+input requires their combined
+current at the terminals.
+
+00:00:13.625 --> 00:00:16.368
+The field branch consumes
+electrical power continuously,
+
+00:00:16.368 --> 00:00:19.895
+and the armature loses power
+through its own resistance.
+
+00:00:20.435 --> 00:00:24.318
+Doubling armature current quadruples armature
+heating if resistance stays constant,
+
+00:00:24.318 --> 00:00:27.424
+even though torque only doubles at fixed flux.
+
+00:00:28.504 --> 00:00:31.651
+Multiply internal voltage
+by armature current to find
+
+00:00:31.651 --> 00:00:34.797
+converted power after accounting
+for the winding losses.
+
+00:00:35.337 --> 00:00:38.535
+Subtract rotational losses such
+as friction, windage and core
+
+00:00:38.535 --> 00:00:41.734
+loss to obtain useful shaft output in this model.
+

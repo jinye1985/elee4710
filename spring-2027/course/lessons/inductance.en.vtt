@@ -1,0 +1,39 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:02.969
+For a linear magnetic circuit with fixed geometry,
+
+00:00:02.969 --> 00:00:06.363
+the flux linkage of a winding
+is proportional to its current.
+
+00:00:06.903 --> 00:00:11.443
+The constant of proportionality is the
+winding inductance, measured in henries.
+
+00:00:12.523 --> 00:00:15.768
+Adding turns increases the
+magnetic driving force per
+
+00:00:15.768 --> 00:00:19.419
+ampere and also links the resulting flux more times.
+
+00:00:19.959 --> 00:00:23.256
+Doubling the turns therefore
+quadruples inductance if the
+
+00:00:23.256 --> 00:00:26.553
+magnetic path stays linear and
+leakage remains negligible.
+
+00:00:27.633 --> 00:00:30.640
+As the current rises, a source supplies energy that
+
+00:00:30.640 --> 00:00:33.647
+accumulates in the magnetic
+field of an ideal inductor.
+
+00:00:34.187 --> 00:00:38.808
+In a core with a narrow air gap, much of
+that energy can reside inside the gap.
+

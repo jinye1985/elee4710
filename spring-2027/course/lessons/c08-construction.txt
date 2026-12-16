@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 08  /  Which winding rotates?
+
+Two electrical systems    Stator armature • rotor field
+In a conventional wound field synchronous machine, the stationary armature carries three phases of alternating current. A separate winding on the rotor carries direct current and creates magnetic poles that turn with the shaft.
+
+Stand on the rotor    One pattern • two viewpoints
+Imagine traveling with the shaft and looking at the magnetic poles produced by the field winding. They appear stationary to you, while a fixed stator winding sees successive north and south poles sweep past.
+
+Check the rotor shape    Round rotor → nearly uniform gap
+A smooth cylindrical rotor keeps the air gap nearly uniform, supporting a simple model with one synchronous reactance. Projecting poles create different magnetic paths along different axes, so a salient pole machine generally needs two reactances.
+
+Check your understanding
+Why can a direct current in the rotor produce alternating voltage in a stationary winding?
+
+Each stationary winding encounters alternating magnetic poles as the rotor turns. Its flux linkage therefore changes even with steady rotor current.

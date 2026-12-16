@@ -1,0 +1,45 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.345
+Each time a magnetic pole sweeps past a
+
+00:00:03.345 --> 00:00:06.189
+rotor winding, the flux linking its turns changes.
+
+00:00:06.729 --> 00:00:09.466
+Faster changes produce larger
+induced voltage, even when
+
+00:00:09.466 --> 00:00:12.545
+the peak flux through the winding stays the same.
+
+00:00:13.625 --> 00:00:15.901
+At standstill the rotor sees the entire
+
+00:00:15.901 --> 00:00:18.502
+rotating field pass by at the supply frequency.
+
+00:00:19.042 --> 00:00:22.254
+Once the rotor reaches ninety
+percent of synchronous speed,
+
+00:00:22.254 --> 00:00:25.822
+it encounters the magnetic pattern
+at one tenth that frequency.
+
+00:00:26.902 --> 00:00:30.462
+With the same sinusoidal air
+gap flux, the induced rotor
+
+00:00:30.462 --> 00:00:34.379
+voltage magnitude also falls to
+one tenth of its standstill value.
+
+00:00:34.919 --> 00:00:38.093
+Beyond synchronous speed the
+rotor encounters the poles
+
+00:00:38.093 --> 00:00:41.664
+in reverse sequence, while frequency
+remains a positive magnitude.
+

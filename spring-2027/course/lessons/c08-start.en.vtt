@@ -1,0 +1,48 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.352
+Picture a stationary excited rotor surrounded by a
+
+00:00:03.352 --> 00:00:06.560
+stator field already rotating
+at its full synchronous speed.
+
+00:00:07.100 --> 00:00:09.891
+During one half cycle the
+field pulls the rotor one way,
+
+00:00:09.891 --> 00:00:12.174
+then pulls it the other way during the next.
+
+00:00:13.254 --> 00:00:16.522
+In the ideal sinusoidal model,
+those opposing torques cancel
+
+00:00:16.522 --> 00:00:19.790
+over one electrical cycle when
+the rotor stays stationary.
+
+00:00:20.330 --> 00:00:23.203
+A controlled drive can instead
+create a slowly rotating
+
+00:00:23.203 --> 00:00:26.077
+field that accelerates while
+the rotor follows in step.
+
+00:00:27.157 --> 00:00:30.373
+A damper cage offers another
+route by developing induction
+
+00:00:30.373 --> 00:00:33.589
+torque while the rotor lags
+behind the rotating field.
+
+00:00:34.129 --> 00:00:37.697
+Near synchronous speed the
+excited rotor can pull into step,
+
+00:00:37.697 --> 00:00:40.909
+eliminating the relative motion
+that induced the cage currents.
+

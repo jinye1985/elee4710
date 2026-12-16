@@ -1,0 +1,316 @@
+WEBVTT
+
+00:00:00.833 --> 00:00:03.936
+Imagine a coil wrapped
+around a closed iron core.
+
+00:00:03.936 --> 00:00:06.349
+A steady current flows through the wire.
+
+00:00:06.882 --> 00:00:09.578
+Now cut a narrow slot through the right side,
+
+00:00:09.578 --> 00:00:12.274
+without changing the current
+or the number of turns.
+
+00:00:12.807 --> 00:00:16.262
+The slot is only one millimeter
+wide. Would you expect
+
+00:00:16.262 --> 00:00:19.716
+a tiny change in magnetic
+flux, or a large one?
+
+00:00:20.249 --> 00:00:22.286
+Take a moment to predict the answer.
+
+00:00:22.286 --> 00:00:25.197
+Keep an eye on the path that the flux follows.
+
+00:00:25.730 --> 00:00:29.755
+By the end of this lesson, you
+should be able to explain why
+
+00:00:29.755 --> 00:00:33.779
+a small gap matters, and estimate its
+effect before reaching for a calculator.
+
+00:00:35.113 --> 00:00:38.624
+Start at the winding. Each
+turn carries the same current.
+
+00:00:38.624 --> 00:00:43.189
+Two hundred turns carrying half an
+ampere give us a hundred ampere turns.
+
+00:00:43.722 --> 00:00:46.381
+This product is the magnetomotive force.
+
+00:00:46.381 --> 00:00:49.483
+It drives flux around the magnetic circuit.
+
+00:00:50.016 --> 00:00:52.744
+Trace the path through
+the iron, across the air,
+
+00:00:52.744 --> 00:00:56.382
+and back to the winding. There
+is no branch in this model.
+
+00:00:56.916 --> 00:01:00.249
+With negligible leakage, the
+same flux crosses each section.
+
+00:01:00.249 --> 00:01:03.953
+The field does not stop
+when it reaches the gap.
+
+00:01:04.486 --> 00:01:09.571
+Flux density is flux divided by area.
+If we ignore spreading at the edges,
+
+00:01:09.571 --> 00:01:15.381
+the iron and air have equal effective areas,
+so they also have the same flux density.
+
+00:01:16.714 --> 00:01:20.809
+Equal flux density does not mean
+equal magnetic field intensity.
+
+00:01:20.809 --> 00:01:25.312
+The link between these quantities is
+the permeability of the material.
+
+00:01:25.846 --> 00:01:30.190
+In our linear model, the iron is
+two thousand times as permeable
+
+00:01:30.190 --> 00:01:34.534
+as free space. Air has almost the
+same permeability as free space.
+
+00:01:35.068 --> 00:01:38.744
+To produce the same flux density,
+the field intensity in the gap
+
+00:01:38.744 --> 00:01:42.421
+must therefore be two thousand
+times as large as in the iron.
+
+00:01:42.954 --> 00:01:46.569
+Now multiply field intensity
+by distance. This gives the
+
+00:01:46.569 --> 00:01:50.185
+magnetomotive force drop
+along each part of the path.
+
+00:01:50.718 --> 00:01:53.031
+A large field intensity acting over a short
+
+00:01:53.031 --> 00:01:55.633
+distance can account for
+most of the total drop.
+
+00:01:56.966 --> 00:02:01.456
+We will use the core from the
+lecture. The window is twenty
+
+00:02:01.456 --> 00:02:05.946
+centimeters wide and thirty centimeters
+tall. Each limb is ten centimeters thick.
+
+00:02:06.479 --> 00:02:09.188
+The mean path runs halfway through the iron.
+
+00:02:09.188 --> 00:02:12.575
+Its width is thirty centimeters
+and its height is forty.
+
+00:02:13.108 --> 00:02:17.584
+Twice the sum of those lengths gives one
+point four meters around the entire loop.
+
+00:02:18.118 --> 00:02:21.688
+When the slot opens, it
+replaces part of the iron.
+
+00:02:21.688 --> 00:02:26.329
+Subtract the gap length from the total
+path before computing the iron reluctance.
+
+00:02:26.862 --> 00:02:29.924
+The core extends five
+centimeters into the page.
+
+00:02:29.924 --> 00:02:34.517
+Multiply this depth by the limb
+thickness and convert to square meters.
+
+00:02:34.517 --> 00:02:38.344
+The area is zero point zero
+zero five square meters.
+
+00:02:39.677 --> 00:02:43.420
+Reluctance tells us how much
+magnetomotive force we need
+
+00:02:43.420 --> 00:02:47.579
+for a given flux. Divide length
+by permeability times area.
+
+00:02:48.112 --> 00:02:51.739
+The two sections are in series,
+so their reluctances add.
+
+00:02:51.739 --> 00:02:56.091
+Divide the available ampere turns
+by that sum to find the flux.
+
+00:02:56.625 --> 00:03:01.554
+Here is a useful shortcut. Divide the
+gap reluctance by the iron reluctance.
+
+00:03:01.554 --> 00:03:05.346
+The common area and the
+permeability of free space cancel.
+
+00:03:05.879 --> 00:03:09.370
+We are left with relative
+permeability times gap length,
+
+00:03:09.370 --> 00:03:11.697
+divided by the remaining iron length.
+
+00:03:12.230 --> 00:03:16.560
+For a one millimeter gap, the ratio
+is about one point four three.
+
+00:03:16.560 --> 00:03:20.558
+This tiny gap already has more
+reluctance than all the remaining iron.
+
+00:03:21.891 --> 00:03:25.818
+Keep the coil current at half
+an ampere. With the gap closed,
+
+00:03:25.818 --> 00:03:30.399
+the linear model gives a flux density
+of about zero point one eight tesla.
+
+00:03:30.932 --> 00:03:34.465
+As the gap grows, the curve
+drops steeply at first.
+
+00:03:34.465 --> 00:03:36.938
+Watch the marker move to one millimeter.
+
+00:03:37.471 --> 00:03:41.964
+The flux density is now about
+zero point zero seven four tesla.
+
+00:03:41.964 --> 00:03:46.082
+That leaves only forty one percent
+of the original flux density.
+
+00:03:46.615 --> 00:03:50.114
+Look at the split in magnetomotive
+force. Nearly fifty nine
+
+00:03:50.114 --> 00:03:53.962
+of our hundred ampere turns are
+now required across the air.
+
+00:03:54.496 --> 00:03:57.185
+The first millimeter has
+a large effect because
+
+00:03:57.185 --> 00:04:00.210
+the initial reluctance
+of the iron is so small.
+
+00:04:01.544 --> 00:04:03.989
+So far we have held current constant.
+
+00:04:03.989 --> 00:04:08.181
+What happens if the design calls
+for a fixed flux density instead?
+
+00:04:08.714 --> 00:04:13.104
+Suppose our target is one tenth
+of a tesla. Start with the
+
+00:04:13.104 --> 00:04:17.493
+desired flux density and multiply
+by area to find the required flux.
+
+00:04:18.027 --> 00:04:21.790
+Multiply that flux by the
+total reluctance to get the
+
+00:04:21.790 --> 00:04:25.554
+required ampere turns. Then
+divide by the number of turns.
+
+00:04:26.087 --> 00:04:29.623
+At a gap of one millimeter, we need about zero
+
+00:04:29.623 --> 00:04:33.158
+point six eight amperes. Increase
+the gap to two millimeters,
+
+00:04:33.158 --> 00:04:37.046
+and the current rises to about
+one point zero seven amperes.
+
+00:04:37.580 --> 00:04:42.570
+The control variable matters. A larger
+gap reduces flux at fixed current,
+
+00:04:42.570 --> 00:04:45.481
+or requires more current at fixed flux.
+
+00:04:46.815 --> 00:04:51.157
+Before you use this model, check
+its limits. In a real gap,
+
+00:04:51.157 --> 00:04:54.775
+the field spreads near the
+edges. We call this fringing.
+
+00:04:55.308 --> 00:04:57.787
+Spreading increases the effective gap area.
+
+00:04:57.787 --> 00:05:02.333
+Ignoring it can make our estimate
+of gap reluctance too high.
+
+00:05:02.866 --> 00:05:08.745
+Leakage also allows some flux to miss the
+gap. And if the iron approaches saturation,
+
+00:05:08.745 --> 00:05:12.664
+a single constant permeability is
+no longer a good approximation.
+
+00:05:13.197 --> 00:05:16.548
+Now open the simulator. Set
+the winding to five amperes
+
+00:05:16.548 --> 00:05:20.235
+and the gap to twenty millimeters,
+as in the original lecture.
+
+00:05:20.768 --> 00:05:23.941
+Predict which section takes most
+of the magnetomotive force.
+
+00:05:23.941 --> 00:05:27.466
+Then work through Example
+one point one, and check the
+
+00:05:27.466 --> 00:05:30.991
+current needed for a target
+of zero point two tesla.
+

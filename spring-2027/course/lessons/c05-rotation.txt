@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 05  /  Voltage from a rotating loop
+
+Choose the angle carefully    λ = N B A cos θ
+Picture a loop rotating at constant speed about a diameter perpendicular to a uniform magnetic field. Measure its angle from the field direction to an arrow drawn perpendicular to the loop.
+
+Flux and voltage peak apart    e = −dλ/dt
+When that arrow aligns with the field, flux linkage reaches a maximum and briefly stops changing. A quarter turn later, linkage passes through zero most rapidly and generated voltage reaches its peak magnitude.
+
+Current sets the reaction torque    P = τ ω
+Connect a resistive load and the induced current produces a reaction torque that opposes the imposed rotation. Maintaining constant speed now takes mechanical input power equal to the driving torque times angular speed.
+
+Check your understanding
+At what orientation is the induced voltage largest in magnitude?
+
+When the coil normal is perpendicular to the field, flux linkage crosses zero at its greatest rate of change.

@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 05  /  Torque across a radial air gap
+
+Where the field points    Radial field • axial current
+Shape the pole faces around a cylindrical rotor so that magnetic flux crosses the gap approximately radially. An active conductor runs parallel to the shaft, and rotation carries it tangentially through the local field.
+
+Each side makes a moment    Each side • r B ℓ i
+The magnetic force acts along a tangent, so its full magnitude contributes to torque about the shaft. A second conductor on the opposite side can produce an opposite force that turns the shaft the same way.
+
+Double the contribution    Two sides • one turning direction
+With matching pole strengths and suitable connections, the two active sides contribute equally to torque and induced voltage. This simple result applies under the pole faces, where we can neglect field changes near the edges.
+
+Check your understanding
+Can the two active sides produce torque when their net force is zero?
+
+Yes. Equal and opposite tangential forces on opposite sides of the shaft form a couple with two reinforcing moments.

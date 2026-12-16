@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.095
+Consider a building that uses sixty kilowatts
+
+00:00:03.095 --> 00:00:06.061
+while its rooftop array
+supplies thirty five kilowatts.
+
+00:00:06.601 --> 00:00:09.483
+If storage is idle and local losses are negligible,
+
+00:00:09.483 --> 00:00:12.685
+the meter records twenty five
+kilowatts entering from the grid.
+
+00:00:13.765 --> 00:00:16.600
+Now let storage supply another ten kilowatts at
+
+00:00:16.600 --> 00:00:19.790
+the same bus while sunlight
+and demand remain unchanged.
+
+00:00:20.330 --> 00:00:22.958
+The import falls to fifteen kilowatts because less
+
+00:00:22.958 --> 00:00:25.915
+power must cross the meter to serve the building.
+
+00:00:26.995 --> 00:00:29.923
+If generation exceeds local demand and the surplus
+
+00:00:29.923 --> 00:00:33.218
+can flow outward, the sign
+of imported power reverses.
+
+00:00:33.758 --> 00:00:36.670
+A negative reading describes a direction relative to
+
+00:00:36.670 --> 00:00:39.946
+our chosen reference, so label
+the reference before calculating.
+

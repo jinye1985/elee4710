@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 04  /  How changing flux creates voltage
+
+One core links two circuits    Flux linkage = turns × flux
+Picture two electrically separate windings wrapped around the same core, with all the magnetic flux linking both windings. A changing current in the primary can create changing flux that induces voltage in the secondary without a conducting connection.
+
+Follow the slope    Induced voltage = −dλ/dt
+Faraday's law relates the induced voltage around a winding to how quickly its flux linkage changes. For sinusoidal flux, the steepest change occurs at a zero crossing, where induced voltage reaches its greatest magnitude.
+
+Each turn adds voltage    Twice the turns → twice the volts
+Every turn links the same changing flux, so twice as many series turns produce twice the induced voltage. The waveform repeats at the original frequency because the same magnetic cycle drives both windings.
+
+Check your understanding
+When sinusoidal flux reaches its positive peak, what is the induced voltage at that instant?
+
+It is zero. Flux has reached a turning point, so its instantaneous rate of change is zero.

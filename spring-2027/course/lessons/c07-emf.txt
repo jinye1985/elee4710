@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 07  /  How slip changes rotor voltage
+
+Watch the changing flux    e = −dλ/dt
+Each time a magnetic pole sweeps past a rotor winding, the flux linking its turns changes. Faster changes produce larger induced voltage, even when the peak flux through the winding stays the same.
+
+Compare with standstill    Rotor frequency = abs(s) × f
+At standstill the rotor sees the entire rotating field pass by at the supply frequency. Once the rotor reaches ninety percent of synchronous speed, it encounters the magnetic pattern at one tenth that frequency.
+
+Read the voltage magnitude    E = abs(s) × E(standstill)
+With the same sinusoidal air gap flux, the induced rotor voltage magnitude also falls to one tenth of its standstill value. Beyond synchronous speed the rotor encounters the poles in reverse sequence, while frequency remains a positive magnitude.
+
+Check your understanding
+If positive slip halves at fixed supply frequency and air-gap flux, what happens to induced rotor voltage and frequency?
+
+Both halve. Rotor conductors encounter the same flux pattern at half the previous relative speed.

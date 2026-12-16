@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 06  /  How a generator builds voltage
+
+A small magnetic memory    Residual flux → initial voltage
+Imagine spinning a shunt generator that still retains a little magnetism from its previous operation. Even with zero field current initially, that residual flux induces a small voltage in the rotating armature.
+
+A reinforcing connection    More voltage → more field current
+With the correct connection, this voltage drives field current that reinforces the original flux and raises the generated voltage. As the iron approaches saturation, each additional ampere of field current produces a smaller increase in voltage.
+
+Find the intersection    E ≈ Rf If
+At fixed speed, compare the open circuit magnetization curve with the straight line representing field resistance. Neglecting the small armature drop, their intersection predicts the operating voltage, which can collapse if field resistance rises too far.
+
+Check your understanding
+Why might a rotating shunt generator produce only a small residual voltage?
+
+The field connection may oppose residual flux, or the speed and field resistance may prevent substantial voltage buildup.

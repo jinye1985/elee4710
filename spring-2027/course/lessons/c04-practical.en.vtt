@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.733
+Real winding conductors have
+resistance, and some magnetic flux
+
+00:00:03.733 --> 00:00:06.967
+around each winding fails to link the other winding.
+
+00:00:07.507 --> 00:00:10.915
+Series resistance accounts for heating,
+while leakage reactance accounts
+
+00:00:10.915 --> 00:00:14.322
+for a voltage drop associated
+with that unshared flux.
+
+00:00:15.402 --> 00:00:18.674
+Even when the secondary delivers
+no current, the primary
+
+00:00:18.674 --> 00:00:22.310
+draws a small current to establish
+the alternating magnetic field.
+
+00:00:22.850 --> 00:00:27.035
+A parallel resistance models real
+core losses, while magnetizing
+
+00:00:27.035 --> 00:00:31.221
+reactance represents the reversible
+energy exchange with that field.
+
+00:00:32.301 --> 00:00:35.447
+Before combining winding impedances,
+express both on the same
+
+00:00:35.447 --> 00:00:38.593
+side of the transformer using
+the squared turns ratio.
+
+00:00:39.133 --> 00:00:42.511
+When excitation current is
+small, moving its branch to the
+
+00:00:42.511 --> 00:00:46.227
+input simplifies the model with little
+change in predicted series drop.
+

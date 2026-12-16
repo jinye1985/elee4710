@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 01  /  How a bridge reverses voltage
+
+Start at the load terminals    Inverter • DC → AC
+A battery supplies a voltage with fixed polarity, yet a motor drive may need an alternating terminal voltage. An inverter creates that change electronically by choosing which battery terminal connects to each end of the load.
+
+Trace one diagonal    vAB = +Vdc
+In an ideal full bridge, one diagonal pair connects terminal A to the positive rail and B to the negative rail. With the opposite diagonal conducting, the source polarity stays fixed while the voltage across the load reverses.
+
+Separate current from voltage    vAB = −Vdc
+For a resistor, current reverses with voltage, but an inductor resists a sudden change in current. Follow the voltage first, then use the properties of the load to predict the current waveform.
+
+Check your understanding
+What reverses when the active diagonal changes in an ideal bridge?
+
+The load voltage reverses. Current through an inductive load can retain its previous direction for a time.

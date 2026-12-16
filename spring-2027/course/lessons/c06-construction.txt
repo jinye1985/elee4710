@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 06  /  How a commutator works
+
+Start inside the machine    Stationary poles • rotating coils
+A coil on the rotor passes under successive magnetic poles as the shaft turns inside a stationary field. The voltage induced in that individual coil changes direction every half turn in this simple machine.
+
+Follow one brush    Split ring → fixed polarity
+Each coil end connects to a copper segment that rotates past a pair of stationary carbon brushes. The brushes exchange segments just as the coil voltage reverses, keeping the same polarity across the external terminals.
+
+Reduce the ripple    More coils → smoother output
+The voltage from one coil still falls to zero twice per revolution in the uniform field model. Distributing several coils around the rotor lets their voltage peaks arrive at different times, smoothing the output.
+
+Check your understanding
+Why does a single rotating coil give a pulsating voltage at the brushes?
+
+The commutator keeps the same brush polarity while the induced voltage magnitude still falls to zero twice per revolution.

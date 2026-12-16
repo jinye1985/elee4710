@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ba0c2f">
+<title>Air-gap lab · Chapter 02 · ELEE 4710</title>
+<style>
+:root{font:17px/1.5 "Segoe UI",Arial,sans-serif;--ink:#142330;--muted:#4b6072;--line:#d5dfe6;--red:#ba0c2f;--blue:#115a83;--teal:#006b65;--light:#f5f8fa;color:var(--ink);background:#f7f8f9;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure{margin:0}
+body{border-top:5px solid var(--red)}
+.wrap{max-width:1170px;width:92%;margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap,.spread,nav,.line,.presets,footer{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header .wrap,.spread,footer{justify-content:space-between}
+header .wrap{min-height:64px;padding:13px 0}
+header strong span{padding-left:16px;margin-left:13px;font-weight:500;border-left:1px solid #cbd5dd;color:var(--muted)}
+nav{gap:clamp(15px,2.4vw,26px);font-size:.9rem}
+a{color:var(--blue);text-underline-offset:4px}
+nav a{font-weight:600;color:var(--ink);text-decoration:none}
+a:hover{color:var(--red);text-decoration:underline}
+h1,h2,h3{line-height:1.17;letter-spacing:-.025em;font-weight:650}
+h1{font-size:clamp(1.85rem,3.6vw,2.5rem);margin-top:4px}
+h2{font-size:1.24rem}
+h3{font-size:1.06rem}
+button,input{font:inherit;color:inherit}
+button{background:#fff;border:1px solid #bbc9d4;padding:9px 14px;border-radius:7px;font-size:.88rem;font-weight:600;cursor:pointer;min-height:44px}
+button:hover{background:#eff3f6;border-color:#8097a8}
+button[aria-pressed=true]{background:#fff4f5;color:#a20c2a;border-color:var(--red)}
+button#reset{background:var(--ink);color:white;border-color:var(--ink)}
+button#reset:hover{background:#30495f}
+:focus-visible{outline:3px solid #196cb1;outline-offset:4px}
+.skip{position:absolute;top:-100px;background:white;padding:8px}.skip:focus{top:4px}
+.intro{margin:clamp(22px,2.9vw,34px) 0 20px}
+.tag,.tiny{color:var(--red);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.tiny{color:var(--muted);letter-spacing:.06em}
+.small,figcaption{font-size:.85rem;line-height:1.42;color:var(--muted)}
+.presets{gap:8px}
+.panel{background:white;border:1px solid var(--line);box-shadow:0 4px 16px #12263804;border-radius:12px}
+.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:18px 0;row-gap:12px;margin-bottom:18px}
+.control{padding:0 clamp(16px,2vw,27px)}
+.control+.control{border-left:1px solid var(--line)}
+.control label{font-weight:600;font-size:.93rem}
+.control .spread{gap:5px}
+.valuebox{display:flex;align-items:center;gap:4px;font-size:.94rem}
+.valuebox span{font-size:.86rem;color:var(--muted)}
+input[type=number]{padding:6px;min-height:40px;width:5.2rem;border:1px solid #b6c6d2;border-radius:6px;font-weight:600;text-align:right;font-size:1rem}
+input[type=number]:invalid{border:2px solid var(--red)}
+input[type=range]{accent-color:var(--red);width:100%;margin:6px 0 0;display:block;height:28px;cursor:pointer}
+.control .small{font-size:.78rem}
+.lab{overflow:hidden}
+.figures,.results{display:grid;grid-template-columns:minmax(0,44%) minmax(0,56%)}
+figure,.datum{padding:20px clamp(17px,2.2vw,27px)}
+figure+figure,.datum+.datum{border-left:1px solid var(--line)}
+figure{display:flex;flex-direction:column}
+figure .spread{min-height:38px;gap:6px}
+figure .spread span{font-size:.86rem;color:var(--muted)}
+figure svg{display:block;max-width:100%;height:auto;overflow:visible}
+.canvas{margin:7px 0;display:flex;align-items:center;justify-content:center;flex:1}
+#core{width:100%;max-height:270px}
+#curve{width:100%;max-height:285px;cursor:crosshair;touch-action:pan-y;user-select:none}
+#scale{font-weight:600;font-size:.8rem;display:flex;align-items:center;gap:7px;cursor:pointer;min-height:38px}
+#scale input{margin:0;accent-color:var(--red);height:18px;width:18px}
+figcaption{display:block;min-height:2.85em}
+figcaption b{color:var(--ink);font-weight:600}
+.results{background:#f4f8fa;border-top:1px solid var(--line)}
+.datum{padding-block:17px}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.metric output,.fraction{font-size:clamp(1.5rem,2.3vw,1.85rem);letter-spacing:-.03em;font-weight:650;line-height:1.3}
+.metric{display:flex;flex-direction:column;gap:4px}
+.metric .number{display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}
+.metric .number span{font-size:.94rem}
+.metric:first-child .number,.fraction{color:var(--red)}
+.bar{height:12px;display:flex;overflow:hidden;border-radius:5px;margin:10px 0 8px;background:#d1dce3}
+#core-share{background:var(--blue)}
+#gap-share{background:var(--red)}
+.drops,.drops span{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.drops{justify-content:space-between;font-size:.83rem}
+.drops i{width:10px;height:10px;display:inline-block;background:var(--blue);border-radius:2px}
+.drops span+span i{background:var(--red)}
+#insight{padding:14px 24px;font-size:.92rem;border-top:1px solid var(--line)}
+#insight strong{color:var(--teal)}
+#summary{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.calc{padding:24px;margin-top:18px}
+.equations{margin-top:15px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 30px}
+.equations>div{border-top:1px solid var(--line);padding-top:13px}
+.equations h3{color:#344d61;font-size:.91rem;letter-spacing:0;margin-bottom:8px}
+.eq{font-family:Cambria,"Times New Roman",serif;font-size:1.18rem;margin:3px 0;overflow-wrap:anywhere}
+.eq sub{font-size:.78em}
+.eq output{font:600 1rem "Segoe UI",Arial,sans-serif}
+.scope{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding:24px 4px}
+.scope h3{margin-bottom:7px}
+.scope p{font-size:.93rem;color:var(--muted)}
+.scope p+p{margin-top:8px}
+.scope .line{margin-top:13px}
+footer{padding:18px 0 34px;border-top:1px solid var(--line);font-size:.88rem}
+[hidden]{display:none!important}
+@media(max-width:1000px){.controls{grid-template-columns:repeat(3,1fr)}.control>div:first-child{align-items:flex-start;flex-direction:column}.valuebox{width:100%}.valuebox input{flex:1}.metric output,.fraction{font-size:1.4rem}.metric .number{gap:3px}.figures,.results{grid-template-columns:1fr 1fr}figure .spread{align-content:flex-start;flex-direction:column;align-items:flex-start;min-height:66px}#scale{min-height:24px}}
+@media(max-width:790px){.figures,.results{grid-template-columns:1fr}.datum+.datum,figure+figure{border-left:0;border-top:1px solid var(--line)}figure .spread{flex-direction:row;align-items:center;align-content:center;min-height:38px}.metric output,.fraction{font-size:1.7rem}figcaption{min-height:0}.equations,.scope{grid-template-columns:1fr}.intro{gap:15px}.scope{gap:19px}.calc{padding:18px}.kpis{gap:9px}.control label{font-size:.82rem}.control{padding-inline:12px}#core{max-height:255px}}
+@media(max-width:570px){:root{font-size:16px}.wrap{width:93%}header .wrap{gap:8px}nav{justify-content:space-between;width:100%;font-size:.84rem;gap:7px}.intro{margin:16px 0 13px}.presets{gap:5px;width:100%}.presets button{padding:8px 9px;font-size:.82rem}.controls{grid-template-columns:1fr;padding:11px 16px;gap:9px}.control{padding:0}.control+.control{border-left:0;border-top:1px solid var(--line);padding-top:9px}.control>div:first-child{align-items:center;flex-direction:row}.valuebox{width:auto;gap:6px}.valuebox input{flex:initial;min-height:37px}.control label{font-size:.95rem}input[type=range]{margin-top:2px;height:22px}.control .small{font-size:.73rem}figure{padding:14px 13px 16px}figure h2{font-size:1.13rem}.canvas{margin-block:6px 10px}.metric output,.fraction{font-size:1.46rem}.metric span{font-size:.8rem}.datum{padding:14px}#insight{padding:12px 15px}.eq{font-size:1.07rem}.scope{padding-inline:2px}.tag{font-size:.7rem}.calc .spread{gap:6px}}
+@media(max-width:380px){.presets button{padding-inline:7px;font-size:.77rem}.metric output,.fraction{font-size:1.22rem}.metric .number span{font-size:.83rem}.metric label{font-size:.79rem}.control label{font-size:.87rem}}
+@media print{body{background:white;border:0}.presets,header nav,input[type=range],.control .small,footer,#scale{display:none}.results,.figures{grid-template-columns:44% 56%}.panel,figure,.scope{break-inside:avoid}.wrap{width:100%}.intro{margin:9px 0}.calc{padding:14px}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<a href="#inputs" class="skip">Skip to controls</a>
+<header><div class="wrap">
+  <strong>IPEM Lab <span>ELEE 4710</span></strong>
+  <nav aria-label="Chapter 2"><a href="pilot.html">← Air-gap lesson</a><a href="index.html#gap">Chapter model</a><a href="examples.html#ex-1-1">Example 1.1</a></nav>
+</div></header>
+<main class="wrap">
+  <section class="intro spread" aria-label="Air-gap experiment">
+    <div><p class="tag">Chapter 02 &nbsp; / &nbsp; Magnetic circuits</p><h1>Air-gap lab</h1></div>
+    <div class="presets" role="group" aria-label="Experiment presets">
+      <button id="lecture" aria-pressed="true" title="20 mm, 5 A, relative permeability 2000">Lecture example</button>
+      <button id="millimeter" aria-pressed="false" title="1 mm, 0.5 A, relative permeability 2000">One millimeter</button>
+      <button id="reset" title="Restore lecture values and linear axes">Reset ↺</button>
+    </div>
+  </section>
+  <noscript>Enable JavaScript for the interactive calculations. All equations run in the browser.</noscript>
+  <section id="inputs" class="panel controls" aria-label="Model inputs">
+    <div class="control">
+      <div class="spread"><label for="gap-value">Air gap g</label><div class="valuebox"><input type="number" id="gap-value" min="0" max="20" step=".01" value="20" inputmode="decimal" aria-label="Air gap in millimeters"><span>mm</span></div></div>
+      <input id="gap" aria-label="Adjust air gap in millimeters" type="range" min="0" max="20" step=".01" value="20">
+      <div class="spread small"><span>0 mm</span><span>20 mm</span></div>
+    </div>
+    <div class="control">
+      <div class="spread"><label for="current-value">Current I</label><div class="valuebox"><input type="number" id="current-value" min="0" max="10" step=".01" value="5" inputmode="decimal" aria-label="Current in amperes"><span>A</span></div></div>
+      <input id="current" aria-label="Adjust current in amperes" type="range" min="0" max="10" step=".01" value="5">
+      <div class="spread small"><span>0 A</span><span>10 A</span></div>
+    </div>
+    <div class="control">
+      <div class="spread"><label for="mu-value">Relative permeability μᵣ</label><div class="valuebox"><input type="number" id="mu-value" min="500" max="5000" step="1" value="2000" inputmode="numeric" aria-label="Relative permeability"></div></div>
+      <input id="mu" aria-label="Adjust relative permeability" type="range" min="500" max="5000" step="1" value="2000">
+      <div class="spread small"><span>500</span><span>5,000</span></div>
+    </div>
+  </section>
+
+  <section class="panel lab" aria-label="Core geometry and flux response">
+    <div class="figures">
+     <figure>
+      <div class="spread"><h2>Magnetic path</h2><span id="length"></span></div>
+      <div class="canvas">
+      <svg id="core" viewBox="0 0 420 246" role="img" aria-labelledby="core-name core-note">
+        <title id="core-name">A rectangular iron core with one gap</title>
+        <desc id="core-note">A 200-turn winding excites the left limb. The right limb contains an adjustable air gap. The window is 20 cm wide by 30 cm high. The uniform core is 10 cm thick and 5 cm deep.</desc>
+        <defs>
+          <linearGradient id="steel" x2="1" y2=".8"><stop stop-color="#dfe8ee"/><stop offset=".32" stop-color="#bccdd9"/><stop offset=".69" stop-color="#e7edf2"/><stop offset="1" stop-color="#bbcdd9"/></linearGradient>
+          <linearGradient id="copper"><stop stop-color="#854112"/><stop offset=".35" stop-color="#df9344"/><stop offset=".7" stop-color="#cd7029"/><stop offset="1" stop-color="#833e14"/></linearGradient>
+          <marker id="dim" markerWidth="6" markerHeight="6" refX="4.5" refY="3" orient="auto-start-reverse"><path d="M0 0L5 3L0 6Z" fill="#526c80"/></marker>
+        </defs>
+        <g fill="#284156" font-size="14">
+          <path d="M129 23H289V223H129ZM169 63V183H249V63Z" fill="url(#steel)" stroke="#819aab" stroke-width="1.4" fill-rule="evenodd"/>
+          <rect x="247" y="116" width="44" height="14" id="cut" fill="white"/>
+          <g id="gap-dim"><path id="gap-lines" fill="none" stroke="#ba0c2f" stroke-width="1.4"/></g>
+          <text id="g-note" x="307" y="119" fill="#a30829" font-weight="600"></text>
+          <text id="gap-note" x="307" y="138" font-size="13" fill="#4b6072"></text>
+          <path d="M293 48H314" stroke="#5f7687"/>
+          <text x="318" y="52">Iron</text>
+          <path d="M129 18V8M169 18V8M130 13H168" fill="none" stroke="#526c80" stroke-width="1.4" marker-start="url(#dim)" marker-end="url(#dim)"/>
+          <text x="120" y="17" text-anchor="end">10 cm</text>
+          <path d="M171 79H247" stroke="#526c80" stroke-width="1.4" marker-start="url(#dim)" marker-end="url(#dim)"/>
+          <rect x="187" y="72" width="44" height="16" fill="white"/>
+          <text x="209" y="83" text-anchor="middle" font-size="13">20 cm</text>
+          <path d="M231 89V181" stroke="#526c80" stroke-width="1.4" marker-end="url(#dim)"/>
+          <path d="M231 78V65" stroke="#526c80" stroke-width="1.4" marker-end="url(#dim)"/>
+          <g transform="translate(231 131) rotate(-90)"><rect x="-23" y="-7" width="46" height="15" fill="white"/><text x="0" y="4" text-anchor="middle" font-size="13">30 cm</text></g>
+          <g id="field">
+            <path d="M149 43H269V203H149Z" fill="none" stroke="#006b65" stroke-width="2.8" stroke-dasharray="6 4"/>
+            <path d="M204 37L218 43L204 49ZM263 159L269 173L275 159ZM216 197L202 203L216 209ZM143 78L149 64L155 78Z" fill="#006b65"/>
+            <text x="307" y="201" fill="#006b65" font-size="14" font-weight="600">Flux Φ</text>
+            <path d="M269 203L292 196H303" fill="none" stroke="#006b65" stroke-width="1.4"/>
+          </g>
+          <g fill="none" stroke-linecap="round">
+            <path stroke="#99531e" stroke-width="4" d="M54 91H121M54 155H121"/>
+            <path stroke="url(#copper)" stroke-width="8" d="M121 91L176 97M121 105L176 111M121 119L176 125M121 133L176 139M121 147L176 153"/>
+            <path stroke="#944811" stroke-width="4" d="M175 97Q184 100 171 103M128 101Q113 102 122 105M175 111Q184 114 171 117M128 115Q113 116 122 119M175 125Q184 128 171 131M128 129Q113 130 122 133M175 139Q184 142 171 145M128 143Q113 144 122 147M175 153Q184 156 171 159M128 157L121 155"/>
+          </g>
+          <path id="current-arrow" d="M87 85L100 91L87 97Z" fill="#99531e"/>
+          <text id="current-note" text-anchor="end" x="105" y="79" font-weight="600"></text>
+          <text x="103" y="125" text-anchor="end" fill="#87420f" font-weight="600">200 turns</text>
+        </g>
+      </svg>
+      </div>
+      <figcaption>Core depth <b>5 cm</b>. Cross section <b>50 cm²</b> throughout. The gap is enlarged for visibility.</figcaption>
+     </figure>
+     <figure>
+      <div class="spread"><h2>Flux density vs. gap</h2><label id="scale"><input type="checkbox" id="log">Log B axis</label></div>
+      <div class="canvas">
+        <svg id="curve" role="img" aria-labelledby="plot-name plot-summary" viewBox="0 0 520 254">
+          <title id="plot-name">Flux density versus gap length</title><desc id="plot-summary"></desc>
+          <g id="plot"></g>
+        </svg>
+      </div>
+      <figcaption><b>Click or drag on the graph</b> to set the gap. The curve holds current and permeability fixed. <span id="mode"></span></figcaption>
+     </figure>
+    </div>
+    <div class="results">
+     <div class="datum kpis">
+      <div class="metric"><label class="small" for="B">Flux density B</label><div class="number"><output id="B"></output><span>T</span></div></div>
+      <div class="metric"><label class="small" for="phi">Flux Φ</label><div class="number"><output id="phi"></output><span>mWb</span></div></div>
+     </div>
+     <div class="datum">
+        <div class="spread"><strong>Gap share of MMF</strong><output id="share" class="fraction"></output></div>
+        <div class="bar" aria-hidden="true"><span id="core-share"></span><span id="gap-share"></span></div>
+        <div class="drops">
+         <span><i></i>Iron <b id="drop-core"></b></span>
+         <span><i></i>Gap <b id="drop-gap"></b></span>
+        </div>
+     </div>
+    </div>
+    <p id="insight"></p>
+    <p id="summary" aria-live="polite" aria-atomic="true"></p>
+  </section>
+  <section class="panel calc" aria-labelledby="equation-title">
+   <div class="spread"><h2 id="equation-title">Follow the calculation</h2><span class="small">A = 0.005 m² &nbsp; · &nbsp; μ₀ ≈ 4π × 10⁻⁷ H/m</span></div>
+   <div class="equations">
+    <div>
+     <h3>1 &nbsp; Separate the two path lengths</h3>
+     <p class="eq">ℓ<sub>c</sub> = 1.40 m − g = <output id="lc"></output></p>
+     <p class="eq">g = <output id="gm"></output></p>
+     <p class="small">The gap replaces the same length of iron along the fixed mean path.</p>
+    </div>
+    <div>
+     <h3>2 &nbsp; Add the series reluctances</h3>
+     <p class="eq">ℜ<sub>c</sub> = ℓ<sub>c</sub> / (μ₀ μᵣ A) = <output id="rc"></output></p>
+     <p class="eq">ℜ<sub>g</sub> = g / (μ₀ A) = <output id="rg"></output></p>
+     <p class="small">Total reluctance <strong id="rt"></strong></p>
+    </div>
+    <div>
+     <h3>3 &nbsp; Compute flux and density</h3>
+     <p class="eq">Φ = NI / (ℜ<sub>c</sub> + ℜ<sub>g</sub>) = <output id="phi-si"></output></p>
+     <p class="eq">B = Φ / A = <output id="b-si"></output></p>
+     <p class="small">Equal areas and no leakage give the same flux density on both sides of each interface.</p>
+    </div>
+    <div>
+     <h3>4 &nbsp; Check the MMF balance</h3>
+     <p class="eq">NI = Φℜ<sub>c</sub> + Φℜ<sub>g</sub> = <output id="mmf"></output></p>
+     <p class="eq">B(g) = μ₀ NI / [(1.40 m − g) / μᵣ + g]</p>
+     <p class="small">MMF means magnetomotive force. At nonzero current the gap takes a fraction ℜ<sub>g</sub> / (ℜ<sub>c</sub> + ℜ<sub>g</sub>) of the total.</p>
+    </div>
+   </div>
+  </section>
+  <section class="scope" aria-label="Interpret the model">
+   <div><h3>Try a controlled comparison</h3><p>Choose <b>One millimeter</b>. Predict what will happen to B if you double the gap to 2 mm. Change only the gap, then compare the two MMF drops. Why does the flux density fall by less than half?</p>
+   <div class="line"><a href="practice.html?topic=air-gap">Practice air gaps →</a></div></div>
+   <div><h3>Where the model stops</h3><p>The calculation assumes a linear core, constant μᵣ and uniform fields. It neglects leakage and fringing. The predictions can exceed realistic material limits at small gaps or high current. Use a measured B–H curve to assess saturation.</p>
+   <p>At zero gap the displayed B refers to iron alone. With zero current, both MMF drops vanish and their percentage is undefined.</p></div>
+  </section>
+  <footer><a href="pilot.html">← Air-gap lesson</a><a href="index.html#gap">Original Chapter 2 model</a><a href="examples.html#ex-1-1">Work through Example 1.1 →</a></footer>
+</main>
+<script>
+'use strict';
+
+const el=id=>document.getElementById(id);
+const set=(id,v)=>el(id).textContent=v;
+const fmt=(x,n=5)=>Number(x.toPrecision(n)).toString();
+const decimal=(x,n=2)=>x.toLocaleString('en-US',{maximumFractionDigits:n});
+const mu0=4*Math.PI*1e-7,N=200,A=.005;
+const lecture=[20,5,2000],one=[1,.5,2000],controls=['gap','current','mu'];
+function model(gap,current,mur){
+  const g=gap/1000,lc=1.4-g,rc=lc/(mu0*mur*A),rg=g/(mu0*A),rt=rc+rg;
+  const mmf=N*current,phi=mmf/rt,b=phi/A,fc=phi*rc,fg=phi*rg;
+  return {gap,g,current,mur,lc,rc,rg,rt,mmf,phi,b,fc,fg,share:mmf>0?100*rg/rt:null};
+}
+const L=66,R=492,T=25,D=204;
+function chart(m){
+  const log=el('log').checked&&m.current>0;
+  const X=g=>L+(R-L)*g/20,bAt=g=>mu0*m.mmf/((1.40-g*.001)/m.mur+g*.001);
+  const peak=bAt(0),floor=bAt(20);
+  let bottom=0,top=1,ticks=[];
+  if(log){
+    bottom=Math.floor(Math.log10(floor));
+    top=Math.ceil(Math.log10(peak));
+    for(let i=bottom;i<=top;i++)ticks.push(10**i);
+  }else{
+    const rough=(peak||.1)/4,order=10**Math.floor(Math.log10(rough));
+    const step=[1,1.25,1.5,2,2.5,3,4,5,6,8,10].find(n=>n*order>=rough)*order;
+    top=4*step;
+    ticks=Array.from({length:5},(_,j)=>j*step);
+  }
+  const Y=b=>D-(D-T)*((log?Math.log10(b):b)-bottom)/(top-bottom);
+  const x=X(m.gap),y=Y(m.b);
+  const path=Array.from({length:401},(_,j)=>(j?'L':'M')+X(j/20).toFixed(2)+' '+Y(bAt(j/20)).toFixed(2)).join('');
+  const xTicks=[0,5,10,15,20];
+  const bx=x>270?x-165:x+11,by=y>97?y-51:y+14;
+  el('plot').innerHTML=`
+    <g font-family="Segoe UI,Arial,sans-serif" font-size="13.5" fill="#425a6b">
+     <text x="${L}" y="15" font-weight="600">${log?'B (T) · log scale':'B (T)'}</text>
+     <text x="279" y="249" text-anchor="middle" font-weight="600">Gap length g (mm)</text>
+     ${ticks.map(v=>`<path d="M${L} ${Y(v)}H${R}" stroke="#d4e1e9"/><text text-anchor="end" x="${L-10}" y="${Y(v)+5}">${fmt(v,4)}</text>`).join('')}
+     ${xTicks.map(v=>`<path d="M${X(v)} ${T}V${D}" stroke="#d4e1e9"/><text text-anchor="middle" x="${X(v)}" y="${D+20}">${v}</text>`).join('')}
+     <path d="M${L} ${T}V${D}H${R}" stroke="#687f90" stroke-width="1.4" fill="none"/>
+     <path d="${path}" stroke="#006b65" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+     <path d="M${L} ${y}H${x}V${D}" fill="none" stroke="#ba0c2f" stroke-width="1.6" stroke-dasharray="5 4"/>
+     <circle cx="${x}" cy="${y}" r="6.3" stroke="white" stroke-width="2" fill="#ba0c2f"/>
+     <g transform="translate(${bx} ${by})">
+      <rect width="154" height="40" fill="white" fill-opacity=".96" stroke="#de9eaa" rx="5"/>
+      <text x="77" y="16" text-anchor="middle" fill="#a40829" font-weight="600">B = ${fmt(m.b,5)} T</text>
+      <text x="77" y="32" text-anchor="middle">g = ${m.gap} mm</text>
+     </g>
+    </g>`;
+  set('plot-summary',m.current>0?
+    `At ${m.current} A and relative permeability ${m.mur}, flux density decreases from ${fmt(peak)} T at zero gap to ${fmt(floor)} T at 20 mm. The selected gap of ${m.gap} mm gives ${fmt(m.b)} T.`:
+    'There is no excitation. Flux density is zero at every gap.');
+  set('mode',m.current===0?'Zero current requires a linear axis.':'The B axis rescales with the inputs.');
+}
+function drawCore(m){
+  const height=m.gap>0?4+m.gap*.65:0;
+  const top=123-height/2,bottom=123+height/2;
+  el('cut').setAttribute('y',top);
+  el('cut').setAttribute('height',height);
+  el('gap-lines').setAttribute('d',`M247 ${top}H300M247 ${bottom}H300M295 ${top-19}V${top}l-3 -6 6 0 -3 6M295 ${bottom+19}V${bottom}l-3 6 6 0 -3 -6`);
+  el('gap-dim').style.display=m.gap?'':'none';
+  el('field').style.display=m.current?'':'none';
+  el('current-arrow').style.display=m.current?'':'none';
+  set('g-note',m.gap?`g = ${m.gap} mm`:'g = 0 mm');
+  set('gap-note',m.gap?'Air':'Closed core');
+  set('current-note','I = '+m.current+' A');
+  set('length','Iron length '+fmt(m.lc,6)+' m');
+}
+let announce;
+function update(){
+  const v=controls.map(key=>el(key).valueAsNumber),m=model(...v);
+  el('lecture').setAttribute('aria-pressed',v.every((n,i)=>n===lecture[i]));
+  el('millimeter').setAttribute('aria-pressed',v.every((n,i)=>n===one[i]));
+  if(!m.current)el('log').checked=false;
+  el('log').disabled=m.current===0;
+  chart(m);drawCore(m);
+  set('B',fmt(m.b,5));set('phi',fmt(m.phi*1000,5));
+  set('b-si',fmt(m.b,6)+' T');set('phi-si',fmt(m.phi,6)+' Wb');
+  set('gm',fmt(m.g,6)+' m');set('lc',fmt(m.lc,6)+' m');
+  set('rc',decimal(m.rc,0)+' A·turn/Wb');
+  set('rg',decimal(m.rg,0)+' A·turn/Wb');
+  set('rt',decimal(m.rt,0)+' A·turn/Wb');
+  set('mmf',decimal(m.mmf)+' A·turn');
+  set('drop-core',decimal(m.fc,3)+' A·turn');set('drop-gap',decimal(m.fg,3)+' A·turn');
+  set('share',m.share===null?'Undefined':m.share.toFixed(2)+'%');
+  el('core-share').style.width=(m.current?100-m.share:0)+'%';
+  el('gap-share').style.width=(m.share||0)+'%';
+  const ratio=m.rg/m.rc,percent=100*m.g/1.4;
+  let message;
+  if(m.current===0)message='<strong>No excitation.</strong> Both drops are zero, so the gap share would require division by zero. Increase current to see the split.';
+  else if(!m.gap)message='<strong>Closed core.</strong> The iron carries the entire MMF drop. The graph’s left endpoint is the maximum B for this current and permeability.';
+  else message=`<strong>${percent.toFixed(3)}% of the path, ${m.share.toFixed(2)}% of the MMF.</strong> The gap reluctance is ${fmt(ratio,4)} times the iron reluctance. Air has much lower permeability than the core.`;
+  if(m.b>=1.5)message+=' <b>Check for saturation.</b> The constant-permeability prediction may be too high for a real core.';
+  el('insight').innerHTML=message;
+  clearTimeout(announce);
+  announce=setTimeout(()=>set('summary',`Air gap ${m.gap} mm. Current ${m.current} A. Relative permeability ${m.mur}. Flux density ${fmt(m.b)} tesla. Flux ${fmt(1000*m.phi)} milliwebers. Gap share ${el('share').textContent}.`),220);
+}
+function change(key,n){
+  el(key).value=n;
+  el(key+'-value').value=el(key).value;
+}
+for(const key of controls){
+  const range=el(key),box=el(key+'-value');
+  range.oninput=()=>{box.value=range.value;update();};
+  box.oninput=()=>{
+    if(box.value!==''&&box.validity.valid){
+      range.value=box.value;
+      update();
+    }
+  };
+  box.onblur=()=>{
+    if(box.value===''||!Number.isFinite(box.valueAsNumber))box.value=range.value;
+    else change(key,Math.max(+box.min,Math.min(+box.max,box.valueAsNumber)));
+    update();
+  };
+  box.onkeydown=e=>{
+    if(e.key==='Enter')box.blur();
+    if(e.key==='Escape'){box.value=range.value;box.blur();}
+  };
+}
+function preset(values,reset=false){
+  for(const [i,key] of controls.entries())change(key,values[i]);
+  if(reset)el('log').checked=false;
+  update();
+}
+el('lecture').onclick=()=>preset(lecture);
+el('millimeter').onclick=()=>preset(one);
+el('reset').onclick=()=>preset(lecture,true);
+el('log').onchange=update;
+const svg=el('curve');
+function selectPoint(event){
+  const p=new DOMPoint(event.clientX,event.clientY).matrixTransform(svg.getScreenCTM().inverse());
+  const mm=Math.min(20,Math.max(0,(p.x-L)*20/(R-L)));
+  change('gap',Math.round(mm*100)/100);
+  update();
+}
+svg.onpointerdown=e=>{
+  if(e.button!==0||!e.isPrimary)return;
+  svg.setPointerCapture(e.pointerId);
+  selectPoint(e);
+};
+svg.onpointermove=e=>{if(svg.hasPointerCapture(e.pointerId))selectPoint(e);};
+svg.onpointerup=e=>{if(svg.hasPointerCapture(e.pointerId))svg.releasePointerCapture(e.pointerId);};
+preset(lecture,true);
+</script>
+</body>
+</html>

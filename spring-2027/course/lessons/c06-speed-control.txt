@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 06  /  Three ways to change speed
+
+Move the speed line    Less voltage → lower speed
+For a constant field, each additional unit of load torque requires a proportional increase in armature current. Reducing armature voltage shifts the whole speed curve downward while leaving its slope unchanged in the ideal model.
+
+Change the slope    More resistance → steeper drop
+Adding series resistance leaves the ideal unloaded speed unchanged because the unloaded armature current is zero. Under load, the extra voltage drop lowers speed and the resistor turns additional electrical power into heat.
+
+Weaken the field    Less flux → less torque per amp
+Once armature voltage reaches its limit, a weaker field can allow operation above base speed. At the same current limit, torque capability falls as speed rises, giving approximately constant converted power when losses are small.
+
+Check your understanding
+At fixed field flux, which adjustment makes the speed versus torque line steeper?
+
+Adding resistance increases the voltage drop for a given armature current, making speed fall faster as load torque rises.

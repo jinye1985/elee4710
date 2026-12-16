@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.150
+Define the turns ratio as the number of
+
+00:00:03.150 --> 00:00:06.131
+primary turns divided by the
+number of secondary turns.
+
+00:00:06.671 --> 00:00:09.277
+If the secondary has twice as many turns,
+
+00:00:09.277 --> 00:00:12.534
+the ratio is one half and the
+secondary voltage doubles.
+
+00:00:13.614 --> 00:00:16.512
+An ideal transformer transfers
+all the incoming power to
+
+00:00:16.512 --> 00:00:19.732
+the load without dissipating
+any in its windings or core.
+
+00:00:20.272 --> 00:00:23.004
+Doubling voltage therefore halves
+the delivered current magnitude
+
+00:00:23.004 --> 00:00:26.077
+for the same apparent power
+passing through the transformer.
+
+00:00:27.157 --> 00:00:30.157
+The source sees a transformed impedance because the
+
+00:00:30.157 --> 00:00:33.531
+primary voltage and primary current
+scale in opposite directions.
+
+00:00:34.071 --> 00:00:37.051
+In this example, halving the
+voltage and doubling the current
+
+00:00:37.051 --> 00:00:40.329
+on the primary side gives one
+quarter of the load impedance.
+

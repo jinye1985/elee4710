@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 05  /  When the sliding bar generates
+
+A voltage that pushes back    V = R i + e
+Connect a sliding bar to a constant voltage source through a resistor and neglect any inductive voltage. As the bar moves forward, its induced voltage opposes the source and leaves less voltage across the resistor.
+
+The balance point    e = V   →   i = 0
+Below the ideal unloaded speed, current flows from the source and the magnetic force drives the bar forward. At exactly that speed, induced voltage matches the source, so current and electromagnetic force both vanish.
+
+Drive past the balance point    e > V   →   i < 0
+Suppose an external drive pushes the bar faster while the source voltage stays the same. Current reverses and the opposing force extracts mechanical power, some of which returns to the source after resistive losses.
+
+Check your understanding
+What changes when an external drive pushes the bar above its ideal no-load speed?
+
+Induced voltage exceeds the source voltage, so current reverses and the bar returns electrical power to a receptive source.

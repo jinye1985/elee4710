@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 04  /  From an ideal core to a real model
+
+Where winding current matters    Series • resistance and leakage
+Real winding conductors have resistance, and some magnetic flux around each winding fails to link the other winding. Series resistance accounts for heating, while leakage reactance accounts for a voltage drop associated with that unshared flux.
+
+What happens without a load?    Shunt • core and magnetization
+Even when the secondary delivers no current, the primary draws a small current to establish the alternating magnetic field. A parallel resistance models real core losses, while magnetizing reactance represents the reversible energy exchange with that field.
+
+Combine compatible quantities    Refer both windings to one side
+Before combining winding impedances, express both on the same side of the transformer using the squared turns ratio. When excitation current is small, moving its branch to the input simplifies the model with little change in predicted series drop.
+
+Check your understanding
+Why can a practical transformer draw input current with its secondary open?
+
+The primary still supplies magnetizing current and real power for core losses, represented by the excitation branch.

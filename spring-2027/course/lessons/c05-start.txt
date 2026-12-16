@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 05  /  How current and speed build up
+
+The instant the switch closes    v = 0   →   e = 0
+Start with a stationary bar and an unenergized winding connected to a constant voltage source through a switch. At closing, the entire applied voltage initially drives a change in current because speed and current are both zero.
+
+Two responses unfold    Net force = mass × acceleration
+Inductance limits how quickly current rises, and that growing current creates the force that accelerates the bar. At the same net force, doubling the moving mass cuts the instantaneous acceleration in half.
+
+A steady balance    k i = b v
+Increasing speed raises the opposing voltage while viscous drag increases in direct proportion to speed. At steady speed the electromagnetic force balances drag, so a small continuing current supplies the mechanical loss.
+
+Check your understanding
+Does a heavier bar change the final speed if all other model parameters stay fixed?
+
+No. Mass sets the response to a net force. At equilibrium the net force is zero for any mass.

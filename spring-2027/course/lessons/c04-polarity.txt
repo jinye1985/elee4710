@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 04  /  What the polarity dots mean
+
+Polarity changes with time    Dots indicate matching references
+Transformer dots identify corresponding winding ends that share the same instantaneous polarity under the ideal coupling convention. When one dotted end becomes negative relative to its opposite end, the other winding follows the same change.
+
+Compare voltage phasors    Equal phasors → zero difference
+Imagine two equal secondary voltage phasors measured from the same reference point in a circuit diagram. When the phasors point in the same direction, subtracting one from the other gives zero voltage difference.
+
+Reverse one reference    Opposite phasors → twice V
+Reversing one winding in the model rotates its voltage phasor through one hundred eighty degrees. The resulting difference doubles in magnitude, explaining why a mismatch can drive circulating current even with no external load.
+
+Check your understanding
+What voltage difference appears between equal secondary voltages that are 180 degrees apart?
+
+The difference equals twice either voltage magnitude because subtracting the opposite phasor adds the two magnitudes.

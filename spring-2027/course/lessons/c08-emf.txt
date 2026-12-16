@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 08  /  From rotor flux to phase voltage
+
+Three displaced waveforms    Phase spacing = 120° electrical
+As sinusoidal rotor flux sweeps past the stator, each phase winding develops a voltage from its changing flux linkage. The winding axes place the three voltage waveforms one hundred twenty electrical degrees apart in a balanced machine.
+
+Isolate one change    Phase voltage ∝ f × flux per pole
+For a fixed winding, the induced voltage magnitude scales with electrical frequency and peak magnetic flux per pole. Hold speed constant and double the actual flux per pole, and the induced phase voltage doubles as well.
+
+Read the excitation curve    Saturation → smaller gains
+Field current controls flux, but as iron saturates each additional ampere produces a smaller increase in flux. Use a measured open circuit curve at the specified speed to relate excitation current to the resulting terminal voltage.
+
+Check your understanding
+At constant speed, does doubling field current always double the open-circuit voltage?
+
+No. Near magnetic saturation, doubling current produces less than twice the original flux and therefore less than twice the voltage.

@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 01  /  How electrical systems fit together
+
+Follow a water pump    Source → drive → motor → pump
+A building needs water on the top floor, but its grid connection supplies electricity at a fixed frequency. Follow the energy from the utility connection to the pump shaft and identify where it changes form.
+
+Three different jobs    Network • converter • machine
+The network delivers electricity, while a power converter adjusts the electrical conditions at the motor terminals. Inside the motor, electric currents interact with a magnetic field to produce torque at the shaft.
+
+Choose the boundary    Power in = power out + losses
+At steady speed, the shaft delivers less power than the drive draws because several components dissipate heat. Draw a boundary around just the motor and decide which losses belong inside your calculation.
+
+Check your understanding
+Which part of a drive produces the shaft torque?
+
+The motor converts electrical input into mechanical torque. A converter controls its electrical supply.

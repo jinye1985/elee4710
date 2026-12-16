@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 07  /  How three phases create rotation
+
+Start with one winding    One phase • one fixed axis
+A single stator phase produces a magnetic effect that grows, shrinks and reverses along a fixed axis. Its direction alternates along that line, so one pulsating arrow alone cannot describe a continuously rotating field.
+
+Add space and time shifts    120° in space and time
+Place the three winding axes one hundred twenty electrical degrees apart and use balanced sinusoidal currents with matching time offsets. As one phase approaches its peak, the other two contribute along their own axes to form a rotating sum.
+
+Predict the resultant    Peak resultant = 1.5 × phase peak
+With ideal sinusoidally distributed windings, the resultant has constant magnitude equal to one and a half times each phase peak. Reversing the time sequence reverses the field direction without changing its speed magnitude or strength.
+
+Check your understanding
+What happens to the ideal rotating field if two phase currents trade places?
+
+The phase sequence reverses, so the field rotates in the opposite direction with the same magnitude and speed.

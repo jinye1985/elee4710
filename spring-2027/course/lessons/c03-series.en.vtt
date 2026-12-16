@@ -1,0 +1,45 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.188
+In a series circuit, the same current passes
+
+00:00:03.188 --> 00:00:05.875
+through the resistor, the
+inductor and the capacitor.
+
+00:00:06.415 --> 00:00:08.702
+Use that current as the reference and
+
+00:00:08.702 --> 00:00:11.315
+add the three voltage drops as complex quantities.
+
+00:00:12.395 --> 00:00:17.019
+An ideal inductor contributes positive
+reactance that increases with frequency,
+
+00:00:17.019 --> 00:00:20.255
+while capacitive reactance has the opposite sign.
+
+00:00:20.795 --> 00:00:24.081
+As frequency increases, the
+magnitude of the capacitive
+
+00:00:24.081 --> 00:00:27.366
+term shrinks and the inductive
+term eventually dominates.
+
+00:00:28.446 --> 00:00:31.691
+At resonance, the two reactive drops have equal
+
+00:00:31.691 --> 00:00:35.342
+magnitudes and opposite directions,
+leaving a purely resistive input.
+
+00:00:35.882 --> 00:00:39.580
+With fixed source voltage and positive
+resistance, the current reaches
+
+00:00:39.580 --> 00:00:43.278
+its maximum even though each
+reactive voltage can be large.
+

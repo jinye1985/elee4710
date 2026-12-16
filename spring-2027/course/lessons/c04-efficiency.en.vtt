@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.745
+At fixed voltage and frequency,
+a simple transformer model
+
+00:00:03.745 --> 00:00:07.350
+treats power dissipated in the
+magnetic core as nearly constant.
+
+00:00:07.890 --> 00:00:10.711
+Winding heating grows with
+current squared, so half the
+
+00:00:10.711 --> 00:00:13.532
+rated current gives one
+quarter of rated copper loss.
+
+00:00:14.612 --> 00:00:17.846
+At first, increasing load spreads the fixed core
+
+00:00:17.846 --> 00:00:21.079
+loss over more useful output
+power, raising efficiency.
+
+00:00:21.619 --> 00:00:25.671
+At constant positive power factor,
+efficiency peaks when copper loss
+
+00:00:25.671 --> 00:00:30.129
+equals core loss, provided that
+point lies within the allowed range.
+
+00:00:31.209 --> 00:00:33.701
+Keep voltage and current magnitudes fixed while
+
+00:00:33.701 --> 00:00:36.550
+reducing the power factor of the connected load.
+
+00:00:37.090 --> 00:00:40.892
+The model predicts unchanged losses
+and less useful real output,
+
+00:00:40.892 --> 00:00:44.694
+so efficiency falls even though
+apparent power stays the same.
+

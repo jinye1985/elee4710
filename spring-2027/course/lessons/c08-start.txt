@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 08  /  Why synchronous starting needs help
+
+A field sweeping past the rotor    Standstill • alternating torque
+Picture a stationary excited rotor surrounded by a stator field already rotating at its full synchronous speed. During one half cycle the field pulls the rotor one way, then pulls it the other way during the next.
+
+The starting problem    Average synchronous torque = 0
+In the ideal sinusoidal model, those opposing torques cancel over one electrical cycle when the rotor stays stationary. A controlled drive can instead create a slowly rotating field that accelerates while the rotor follows in step.
+
+A second route to synchronism    Induction torque → magnetic lock
+A damper cage offers another route by developing induction torque while the rotor lags behind the rotating field. Near synchronous speed the excited rotor can pull into step, eliminating the relative motion that induced the cage currents.
+
+Check your understanding
+Why does a damper cage cease to provide induction torque once the rotor reaches synchronism?
+
+At synchronism there is no relative motion between the fundamental field and the cage, so that field induces no cage current.

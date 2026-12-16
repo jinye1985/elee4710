@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 02  /  Where an inductor stores energy
+
+Connect flux and current    λ = L i
+For a linear magnetic circuit with fixed geometry, the flux linkage of a winding is proportional to its current. The constant of proportionality is the winding inductance, measured in henries.
+
+Count turns twice    L = N² / reluctance
+Adding turns increases the magnetic driving force per ampere and also links the resulting flux more times. Doubling the turns therefore quadruples inductance if the magnetic path stays linear and leakage remains negligible.
+
+Build the field gradually    W = ½ L i²
+As the current rises, a source supplies energy that accumulates in the magnetic field of an ideal inductor. In a core with a narrow air gap, much of that energy can reside inside the gap.
+
+Check your understanding
+At fixed inductance, what happens to stored energy if current triples?
+
+It rises by a factor of nine because the energy depends on the square of current.

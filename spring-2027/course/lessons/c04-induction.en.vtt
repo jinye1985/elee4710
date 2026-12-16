@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.970
+Picture two electrically separate
+windings wrapped around the same core,
+
+00:00:03.970 --> 00:00:06.746
+with all the magnetic flux linking both windings.
+
+00:00:07.286 --> 00:00:10.931
+A changing current in the
+primary can create changing flux
+
+00:00:10.931 --> 00:00:14.577
+that induces voltage in the secondary
+without a conducting connection.
+
+00:00:15.657 --> 00:00:18.490
+Faraday's law relates the induced voltage around a
+
+00:00:18.490 --> 00:00:21.323
+winding to how quickly its flux linkage changes.
+
+00:00:21.863 --> 00:00:25.491
+For sinusoidal flux, the steepest change occurs at a
+
+00:00:25.491 --> 00:00:29.119
+zero crossing, where induced voltage
+reaches its greatest magnitude.
+
+00:00:30.199 --> 00:00:33.427
+Every turn links the same changing flux, so twice
+
+00:00:33.427 --> 00:00:36.654
+as many series turns produce
+twice the induced voltage.
+
+00:00:37.194 --> 00:00:39.909
+The waveform repeats at the original frequency
+
+00:00:39.909 --> 00:00:43.011
+because the same magnetic
+cycle drives both windings.
+

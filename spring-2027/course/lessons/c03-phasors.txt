@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 03  /  From a sinusoid to a phasor
+
+Match the heating effect    Irms = Ipeak / √2
+Imagine driving a resistor with a sinusoidal current, then finding a constant current that produces the same average heating. That constant value is the root mean square current, equal to the sinusoidal peak divided by the square root of two.
+
+Choose a common clock    sin θ = cos(θ − 90°)
+Use a cosine reference throughout the circuit so that every phase angle describes a shift from the same clock. A sine wave reaches its peak one quarter cycle later than a cosine wave with the same argument.
+
+Separate different frequencies    One frequency per phasor model
+Phasors remove the shared rotation of sinusoids at one frequency and retain their relative angles and magnitudes. For a linear circuit with harmonics, solve each frequency separately and combine the resulting waveforms in time.
+
+Check your understanding
+Why does a sinusoid with a 10 A peak have an RMS value near 7.07 A?
+
+For a sinusoid, the mean squared value is half the peak squared. Taking the square root gives 10 divided by √2.

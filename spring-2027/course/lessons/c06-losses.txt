@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 06  /  Where motor input power goes
+
+Set the boundary    Input = terminal V × line I
+Draw a boundary around the complete shunt motor, including its field winding and the rotating armature. The supply feeds both branches, so calculating electrical input requires their combined current at the terminals.
+
+Account for the windings    Armature loss = I² R
+The field branch consumes electrical power continuously, and the armature loses power through its own resistance. Doubling armature current quadruples armature heating if resistance stays constant, even though torque only doubles at fixed flux.
+
+Follow the shaft power    Shaft output = E I − P(rot)
+Multiply internal voltage by armature current to find converted power after accounting for the winding losses. Subtract rotational losses such as friction, windage and core loss to obtain useful shaft output in this model.
+
+Check your understanding
+Why does a running shunt motor draw power even with no shaft load?
+
+The field winding and armature dissipate heat, and internal conversion supplies friction, windage and core losses.

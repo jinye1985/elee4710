@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 04  /  Matching a load to a source
+
+The source has resistance    Source resistance limits current
+Consider a fixed sinusoidal voltage source with a series resistance supplying a load through an ideal transformer. A very small reflected load receives little voltage, while a very large one draws little current.
+
+Choose the middle ground    Reflected load = a² × actual load
+For purely resistive elements, the load receives maximum power when its reflected resistance equals the internal source resistance. If the physical load has nine times that resistance, a primary to secondary turns ratio of one to three achieves the match.
+
+Count both shares    Matched power → 50% efficiency
+At the matching point, the same primary current passes through two equal resistances in the equivalent circuit. The internal source resistance dissipates as much power as the load receives, leaving an overall efficiency of fifty percent.
+
+Check your understanding
+Why is source-to-load efficiency only 50 percent at the resistive maximum-power point?
+
+The reflected load and internal resistances are equal and carry the same primary current, so each dissipates half the total power.

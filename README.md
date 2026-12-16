@@ -6,6 +6,7 @@
 | --- | --- |
 | Original Magnetic Circuit Analysis lecture | **[Open the original lecture →](https://jinye1985.github.io/elee4710/)** |
 | Complete course: all eight chapters | **[Open the complete course →](https://jinye1985.github.io/elee4710/course/)** |
+| Spring 2027 study center · 60 concept videos, practice, labs and projects | **[Open the new edition →](https://jinye1985.github.io/elee4710/spring-2027/)** · [Download the offline ZIP](https://github.com/jinye1985/elee4710/archive/refs/heads/spring-2027-offline.zip) (extract and open `START-HERE.html`) |
 
 The original homepage also includes an **Open Complete Course** button. Both versions are available through the same GitHub Pages site after this upload is deployed.
 

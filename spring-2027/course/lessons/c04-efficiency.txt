@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 04  /  Finding peak transformer efficiency
+
+Two losses behave differently    Core loss ≈ constant
+At fixed voltage and frequency, a simple transformer model treats power dissipated in the magnetic core as nearly constant. Winding heating grows with current squared, so half the rated current gives one quarter of rated copper loss.
+
+Why efficiency reaches a peak    Peak efficiency • copper = core
+At first, increasing load spreads the fixed core loss over more useful output power, raising efficiency. At constant positive power factor, efficiency peaks when copper loss equals core loss, provided that point lies within the allowed range.
+
+What power factor changes    Lower power factor → fewer watts
+Keep voltage and current magnitudes fixed while reducing the power factor of the connected load. The model predicts unchanged losses and less useful real output, so efficiency falls even though apparent power stays the same.
+
+Check your understanding
+What happens to modeled winding losses at half rated load current?
+
+They fall to one quarter of rated winding losses because copper loss varies with current squared at fixed resistance.

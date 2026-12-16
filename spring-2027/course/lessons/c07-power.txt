@@ -1,0 +1,15 @@
+ELEE 4710  /  Chapter 07  /  From the air gap to the shaft
+
+Define the starting power    Input − stator losses = gap power
+Start with the electrical power entering all three phases of a motor operating at steady speed. After subtracting stator copper and core losses, the remaining power crosses the air gap into the rotor.
+
+Use slip to divide the power    Rotor copper loss = s × gap power
+If rotor core loss is negligible, the slip fraction of air gap power becomes heat in the rotor conductors. At four percent slip, ninety six percent of that air gap power becomes mechanical power inside the machine.
+
+Find usable output    Efficiency = shaft output / input
+Friction and windage take another share of converted power before the shaft delivers useful output to the load. Divide that shaft output by the original electrical input to find the efficiency of the entire motor.
+
+Check your understanding
+Why does a motor with 4 percent slip generally have efficiency below 96 percent?
+
+The 96 percent fraction applies only to power crossing the air gap. Stator and mechanical losses further reduce overall efficiency.

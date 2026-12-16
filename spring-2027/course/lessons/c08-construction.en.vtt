@@ -1,0 +1,45 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:03.345
+In a conventional wound field synchronous machine,
+
+00:00:03.345 --> 00:00:07.002
+the stationary armature carries
+three phases of alternating current.
+
+00:00:07.542 --> 00:00:10.392
+A separate winding on the
+rotor carries direct current
+
+00:00:10.392 --> 00:00:13.242
+and creates magnetic poles that turn with the shaft.
+
+00:00:14.322 --> 00:00:16.946
+Imagine traveling with the shaft and looking at
+
+00:00:16.946 --> 00:00:19.570
+the magnetic poles produced by the field winding.
+
+00:00:20.110 --> 00:00:23.111
+They appear stationary to you, while a fixed stator
+
+00:00:23.111 --> 00:00:26.112
+winding sees successive north
+and south poles sweep past.
+
+00:00:27.192 --> 00:00:30.726
+A smooth cylindrical rotor keeps
+the air gap nearly uniform,
+
+00:00:30.726 --> 00:00:33.554
+supporting a simple model with
+one synchronous reactance.
+
+00:00:34.094 --> 00:00:38.018
+Projecting poles create different
+magnetic paths along different axes,
+
+00:00:38.018 --> 00:00:41.943
+so a salient pole machine
+generally needs two reactances.
+
